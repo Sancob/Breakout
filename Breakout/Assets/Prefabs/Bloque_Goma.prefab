@@ -58,7 +58,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7943868885490695513, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
       propertyPath: m_Name
-      value: Bloque Variant
+      value: Bloque_Goma
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5823036637233693432, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
