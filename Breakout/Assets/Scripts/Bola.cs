@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEditor.ShaderGraph.Internal;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class Bola : MonoBehaviour
@@ -11,6 +12,7 @@ public class Bola : MonoBehaviour
 
     public int damage = 1;
     public int ogDamage = 1;
+    private bool isGameStarted = false;
     private Coroutine efectoCoroutine;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -18,12 +20,26 @@ public class Bola : MonoBehaviour
     {
         ogSpeed = speed;
         ogDamage = damage;
+
+        Vector3 posicionInicial = GameObject.FindGameObjectWithTag("Player").transform.position;
+        posicionInicial.y += 3;
+        this.transform.position = posicionInicial;
+        this.transform.SetParent(GameObject.FindGameObjectWithTag("Player").transform);
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        if(Input.GetKeyDown(KeyCode.Space) || Input.GetButton("Submit"))
+        {
+            if(!isGameStarted)
+            {
+                isGameStarted = true;
+                this.transform.SetParent(null);
+                GetComponent<Rigidbody>().linearVelocity = speed * Vector3.up;
+
+            }
+        }
     }
 
     public void ActivarBoostVel()

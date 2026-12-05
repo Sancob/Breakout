@@ -82,4 +82,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1d9387393a49314d8a4bc0a68fce5d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bloque_Madera
+  bola: {fileID: 0}
   resistencia: 1
