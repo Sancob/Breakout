@@ -509,6 +509,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bloque Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 3642597666562339959, guid: e79917e0b27691f4fa5560c0779f9f08, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7957472926409292926, guid: e79917e0b27691f4fa5560c0779f9f08, type: 3}
       propertyPath: m_LocalScale.x
       value: 4
@@ -531,7 +535,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7957472926409292926, guid: e79917e0b27691f4fa5560c0779f9f08, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.6
+      value: 0.31
       objectReference: {fileID: 0}
     - target: {fileID: 7957472926409292926, guid: e79917e0b27691f4fa5560c0779f9f08, type: 3}
       propertyPath: m_LocalRotation.w
@@ -578,6 +582,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bloque_Madera (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4197153059870961442, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7412023698082359083, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
       propertyPath: m_LocalScale.x
       value: 4
@@ -600,7 +608,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7412023698082359083, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.6
+      value: 0.30999994
       objectReference: {fileID: 0}
     - target: {fileID: 7412023698082359083, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -665,7 +673,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 787890671202641234, guid: 5edc7bd9b2b441444a3a8b110e426be8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.6
+      value: 0.30999994
       objectReference: {fileID: 0}
     - target: {fileID: 787890671202641234, guid: 5edc7bd9b2b441444a3a8b110e426be8, type: 3}
       propertyPath: m_LocalRotation.w
@@ -695,6 +703,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6200509268871097691, guid: 5edc7bd9b2b441444a3a8b110e426be8, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7319459504021503303, guid: 5edc7bd9b2b441444a3a8b110e426be8, type: 3}
       propertyPath: m_Name
       value: Bloque_Piedra
@@ -714,7 +726,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3723827588679337469, guid: 3ad98080a4f972046aea988b29bdb882, type: 3}
       propertyPath: speed
-      value: 25
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 4108874350573605407, guid: 3ad98080a4f972046aea988b29bdb882, type: 3}
       propertyPath: m_LocalPosition.x
@@ -777,6 +789,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Bloque_Madera
       objectReference: {fileID: 0}
+    - target: {fileID: 4197153059870961442, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7412023698082359083, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
       propertyPath: m_LocalScale.x
       value: 4
@@ -799,7 +815,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7412023698082359083, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.6
+      value: 0.30999994
       objectReference: {fileID: 0}
     - target: {fileID: 7412023698082359083, guid: 235b3ff8d3dbbad429c21bb1ec00e2f6, type: 3}
       propertyPath: m_LocalRotation.w
@@ -864,7 +880,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3778155382627765815, guid: 6453020d8c120a24da1a253e7c7af998, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.7
+      value: 0.21000004
       objectReference: {fileID: 0}
     - target: {fileID: 3778155382627765815, guid: 6453020d8c120a24da1a253e7c7af998, type: 3}
       propertyPath: m_LocalRotation.w
@@ -897,6 +913,10 @@ PrefabInstance:
     - target: {fileID: 6562417051660211746, guid: 6453020d8c120a24da1a253e7c7af998, type: 3}
       propertyPath: m_Name
       value: Bloque_Mystery
+      objectReference: {fileID: 0}
+    - target: {fileID: 7533731067651851838, guid: 6453020d8c120a24da1a253e7c7af998, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEditor.ShaderGraph.Internal;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class Bola : MonoBehaviour
 {
@@ -30,7 +31,7 @@ public class Bola : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Space) || Input.GetButton("Submit"))
+        if(Input.GetKeyDown(KeyCode.Space) || Input.GetButton("Submit") || Input.GetKeyDown(KeyCode.JoystickButton1))
         {
             if(!isGameStarted)
             {

@@ -135,8 +135,12 @@ m_ResolvedPackages:
     - 2.13.4
     - 2.13.5
     - 2.13.6
+    - 2.14.0
+    - 2.15.0
     compatible:
     - 2.13.6
+    - 2.14.0
+    - 2.15.0
     recommended: 2.13.6
     deprecated: []
   dependencies: []
@@ -290,9 +294,11 @@ m_ResolvedPackages:
     - 3.0.39
     - 3.0.40
     - 3.1.0
+    - 3.1.1
     compatible:
     - 3.1.0
-    recommended: 3.1.0
+    - 3.1.1
+    recommended: 3.1.1
     deprecated:
     - 3.0.37
   dependencies: []
@@ -409,11 +415,13 @@ m_ResolvedPackages:
     - 2.0.26
     - 2.0.27
     - 2.0.28
+    - 2.0.29
     compatible:
     - 2.0.26
     - 2.0.27
     - 2.0.28
-    recommended: 2.0.28
+    - 2.0.29
+    recommended: 2.0.29
     deprecated: []
   dependencies:
   - name: com.unity.test-framework
@@ -574,9 +582,11 @@ m_ResolvedPackages:
     - 1.19.0
     - 1.20.0
     - 1.20.1
+    - 1.20.2
     compatible:
     - 1.20.1
-    recommended: 1.20.1
+    - 1.20.2
+    recommended: 1.20.2
     deprecated: []
   dependencies:
   - name: com.unity.modules.uielements

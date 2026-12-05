@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1536
     height: 772.8
   m_ShowMode: 4
-  m_Title: Game
+  m_Title: Project
   m_RootView: {fileID: 7}
   m_MinSize: {x: 875, y: 300}
   m_MaxSize: {x: 10000, y: 10000}
@@ -59,52 +59,27 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: GameView
-  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.DockArea
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 284
-    width: 815.2
-    height: 221.6
-  m_MinSize: {x: 201, y: 226}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 18}
-  m_Panes:
-  - {fileID: 18}
-  - {fileID: 19}
-  m_Selected: 0
-  m_LastSelected: 1
---- !u!114 &4
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: HierarchyWindow
+  m_Name: SceneView
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 245.6
-    height: 505.6
-  m_MinSize: {x: 51, y: 76}
+    width: 815.2
+    height: 284
+  m_MinSize: {x: 201, y: 226}
   m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 23}
+  m_ActualView: {fileID: 15}
   m_Panes:
-  - {fileID: 23}
+  - {fileID: 15}
+  - {fileID: 16}
+  - {fileID: 17}
   m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &5
+  m_LastSelected: 2
+--- !u!114 &4
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -130,7 +105,7 @@ MonoBehaviour:
   - {fileID: 21}
   m_Selected: 0
   m_LastSelected: 0
---- !u!114 &6
+--- !u!114 &5
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -140,24 +115,49 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: SceneView
+  m_Name: HierarchyWindow
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
     serializedVersion: 2
     x: 0
     y: 0
+    width: 245.6
+    height: 505.6
+  m_MinSize: {x: 51, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
+  m_ActualView: {fileID: 23}
+  m_Panes:
+  - {fileID: 23}
+  m_Selected: 0
+  m_LastSelected: 0
+--- !u!114 &6
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: GameView
+  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.DockArea
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 284
     width: 815.2
-    height: 284
+    height: 221.6
   m_MinSize: {x: 201, y: 226}
   m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 15}
+  m_ActualView: {fileID: 18}
   m_Panes:
-  - {fileID: 15}
-  - {fileID: 16}
-  - {fileID: 17}
+  - {fileID: 18}
+  - {fileID: 19}
   m_Selected: 0
-  m_LastSelected: 2
+  m_LastSelected: 1
 --- !u!114 &7
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -173,7 +173,7 @@ MonoBehaviour:
   m_Children:
   - {fileID: 10}
   - {fileID: 9}
-  - {fileID: 13}
+  - {fileID: 11}
   m_Position:
     serializedVersion: 2
     x: 0
@@ -199,9 +199,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
-  - {fileID: 4}
   - {fileID: 5}
-  - {fileID: 11}
+  - {fileID: 4}
+  - {fileID: 13}
   m_Position:
     serializedVersion: 2
     x: 0
@@ -268,24 +268,19 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12042, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
-  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.SplitView
-  m_Children:
-  - {fileID: 6}
-  - {fileID: 3}
+  m_EditorClassIdentifier: 
+  m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 720.8
-    y: 0
-    width: 815.2
-    height: 505.6
-  m_MinSize: {x: 100, y: 112}
-  m_MaxSize: {x: 8096, y: 16192}
-  vertical: 1
-  controlID: 45
-  draggingID: 0
+    x: 0
+    y: 752.8
+    width: 1536
+    height: 20
+  m_MinSize: {x: 0, y: 0}
+  m_MaxSize: {x: 0, y: 0}
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -320,19 +315,24 @@ MonoBehaviour:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12042, guid: 0000000000000000e000000000000000, type: 0}
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12010, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children: []
+  m_EditorClassIdentifier: UnityEditor.dll::UnityEditor.SplitView
+  m_Children:
+  - {fileID: 3}
+  - {fileID: 6}
   m_Position:
     serializedVersion: 2
-    x: 0
-    y: 752.8
-    width: 1536
-    height: 20
-  m_MinSize: {x: 0, y: 0}
-  m_MaxSize: {x: 0, y: 0}
+    x: 720.8
+    y: 0
+    width: 815.2
+    height: 505.6
+  m_MinSize: {x: 100, y: 112}
+  m_MaxSize: {x: 8096, y: 16192}
+  vertical: 1
+  controlID: 45
+  draggingID: 0
 --- !u!114 &14
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -942,9 +942,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -10.191896, y: 0.5898559, z: -17.60231}
+    m_Target: {x: -3.6902194, y: -1.760567, z: -8.5338}
     speed: 2
-    m_Value: {x: -10.191896, y: 0.5898559, z: -17.60231}
+    m_Value: {x: -3.6902194, y: -1.760567, z: -8.5338}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -991,9 +991,9 @@ MonoBehaviour:
     m_gridOpacity: 0.5
     m_NearestPlaneToHandleMode: 0
   m_Rotation:
-    m_Target: {x: -0.17850956, y: -0.10985502, z: 0.020068517, w: -0.977606}
+    m_Target: {x: -0.117360085, y: -0.21888372, z: 0.026530866, w: -0.9683369}
     speed: 2
-    m_Value: {x: -0.17850955, y: -0.10985501, z: 0.020068515, w: -0.97760594}
+    m_Value: {x: -0.11736009, y: -0.21888374, z: 0.026530867, w: -0.9683369}
   m_Size:
     m_Target: 1.0606605
     speed: 2
@@ -1340,7 +1340,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs
+    - Assets/Scripts
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1351,7 +1351,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Prefabs
+  - Assets/Scripts
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Repositorios\Breakout\Breakout
   m_LockTracker:
@@ -1360,12 +1360,12 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 30.800018}
     m_SelectedIDs:
-    - m_rawData: 1099511649558
+    - m_rawData: 1099511656447
     m_LastClickedID:
-      m_rawData: 1099511649558
+      m_rawData: 1099511656447
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511649874
+    - m_rawData: 1099511649878
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1399,7 +1399,7 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511649874
+    - m_rawData: 1099511649878
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1427,10 +1427,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_rawData: 1099511649966
+    m_SelectedInstanceIDs: []
     m_LastClickedEntityId:
-      m_rawData: 1099511649966
+      m_rawData: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
@@ -1509,7 +1508,7 @@ MonoBehaviour:
     m_CachedPref: 160
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
-  m_LastVerticalScrollValue: 791.99994
+  m_LastVerticalScrollValue: 0
   m_GlobalObjectId: 
   m_InspectorMode: 0
   m_LockTracker:
@@ -1839,7 +1838,7 @@ MonoBehaviour:
     m_DynamicPanelBehaviorModified: 0
   m_ViewState:
     ValidContent: 10
-    ViewModelState: 7adaee72040000001c0000001c020000020000000b000000ffffffff2212f54802000000180000000100000076fa4866010000002c0000000a000000999c27a03b650a46a277b1ae3169a95073510000000300000100000002000000c755b413000000000000000000000000999c27a03b650a46a277b1ae3169a950cc5b00000001000000000000020000007f6e7118000000000000000000000000999c27a03b650a46a277b1ae3169a950c75b00000001000000000000020000001d18a031000000000000000000000000999c27a03b650a46a277b1ae3169a950c35b000000010000000000000200000047fd0e85a3f19365fc761dbb183f7e0b999c27a03b650a46a277b1ae3169a950b55600000001000000000000020000003ebf17f98f1ba0096790b62d519ee74e999c27a03b650a46a277b1ae3169a950ca5600000001000000000000020000003ebf17f98f1ba0095483197a00000000999c27a03b650a46a277b1ae3169a950d15600000001000000000000020000006ba487cfb04812012fe4c86c00000000999c27a03b650a46a277b1ae3169a950d8560000000100000000000002000000fba54a70871a1554b8c1180700000000999c27a03b650a46a277b1ae3169a950ae56000000010000020000000200000022562c108a63125b785da43aaea91c64999c27a03b650a46a277b1ae3169a950bc5600000001000000000000020000005103fd115e957752090dcf7debae2715999c27a03b650a46a277b1ae3169a950c35600000001000000000000y
+    ViewModelState: 7adaee72040000001c0000001c020000020000000b000000ffffffff2212f54802000000180000000100000076fa4866010000002c0000000a000000999c27a03b650a46a277b1ae3169a950ac6d0000000300000100000002000000c755b413000000000000000000000000999c27a03b650a46a277b1ae3169a950be7700000001000000000000020000007f6e7118000000000000000000000000999c27a03b650a46a277b1ae3169a950b97700000001000000000000020000001d18a031000000000000000000000000999c27a03b650a46a277b1ae3169a950b577000000010000000000000200000047fd0e85a3f19365fc761dbb183f7e0b999c27a03b650a46a277b1ae3169a950637100000001000000000000020000003ebf17f98f1ba0096790b62d519ee74e999c27a03b650a46a277b1ae3169a950557100000001000000000000020000003ebf17f98f1ba0095483197a00000000999c27a03b650a46a277b1ae3169a950717100000001000000000000020000006ba487cfb04812012fe4c86c00000000999c27a03b650a46a277b1ae3169a9506a710000000100000000000002000000fba54a70871a1554b8c1180700000000999c27a03b650a46a277b1ae3169a9504771000000010000000000000200000022562c108a63125b785da43aaea91c64999c27a03b650a46a277b1ae3169a9505c7100000001000000000000020000005103fd115e957752090dcf7debae2715999c27a03b650a46a277b1ae3169a9504e7100000001000000000000y
     SearchText: 
     Columns:
     - ColumnId: Visibility
