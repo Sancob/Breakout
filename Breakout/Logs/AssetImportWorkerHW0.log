@@ -260,6 +260,16 @@ Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 22
 ========================================================================
 Received Prepare
+<<<<<<< HEAD
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.65 ms, found 3 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.0 MB). Loaded Objects now: 5675.
+Memory consumption went from 331.2 MB to 328.2 MB.
+Total: 10.080600 ms (FindLiveObjects: 0.346500 ms CreateObjectMapping: 0.106900 ms MarkObjects: 8.518500 ms  DeleteObjects: 0.893900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+=======
 AcceleratorClientConnectionCallback - disconnected - :0
 Refreshing native plugins compatible for Editor in 3.65 ms, found 3 plugins.
 Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
@@ -273,3 +283,4 @@ AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
 Process exiting
 [ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+>>>>>>> main

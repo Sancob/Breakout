@@ -402,38 +402,3 @@ Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/Qualit
 Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
 Refreshing native plugins compatible for Editor in 2.70 ms, found 3 plugins.
 Asset Pipeline Refresh (id=cad15b9b63865be46bdfdf25f7872eff): Total: 0.055 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=0a531bfe279eca34b990396c59c3f641): Total: 0.016 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-MonoPathRemapper: Attempts to remap: 30545; Successful remaps: 18346
-Serialized file version minimum: 23, current 23
-[LAYOUT] About to save layout C:\Repositorios\Breakout\Breakout\UserSettings\Layouts\default-6000.dwlt
-[LAYOUT] About to save layout C:/Users/santi/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
-Input System module state changed to: ShutdownInProgress.
-Input Polling Thread exited.
-Input System module state changed to: Shutdown.
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-[Physics::Module] Cleanup current backend.
-[Physics::Module] Id: 0xf2b8ea05
-[Licensing::IpcConnector] LicenseClient-santi-notifications channel disconnected successfully.
-[Licensing::IpcConnector] LicenseClient-santi channel disconnected successfully.
-Lingering sessions upon destruction of worker manager
-Unity Data Store service was successfully shut down
-UDS shutting down local client system
-Shut down UDS service system complete
-AcceleratorClientConnectionCallback - disconnected - :0
-Cleanup mono
-CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000005574, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000003B88, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000005574, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000003B88, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 4876
-VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
-Checking for leaked weakptr:
-  Found no leaked weakptrs.
-[Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796441827795,"processId":19096,"allocatedMemory":16741569,"memoryLabels":[{"Default":195356},{"Permanent":15516},{"NewDelete":71361},{"Thread":4208672},{"Manager":821536},{"VertexData":8},{"Geometry":824},{"Shader":871003},{"Material":132},{"TextureCache":1672},{"GfxDevice":64056},{"GfxThread":9216},{"Animation":952},{"Audio":984},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":150088},{"Input":45280},{"JobScheduler":256},{"TextLib":47779},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1342696},{"BaseObject":48912},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":25211},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":310576},{"StaticString":3808},{"Utility":2674970},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":14973},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7584},{"WebRequest":5634},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":936},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":269148},{"EditorUtility":425404},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4521127},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36918},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}
