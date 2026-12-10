@@ -32,3 +32,6 @@ Starting Unity Data Store Application
 0x00007ffdc54adda7 (KERNEL32) BaseThreadInitThunk
 0x00007ffdc67f9c6c (ntdll) RtlUserThreadStart
 
+Unity Data Store Application Complete
+[Warning] Shutting down service while there are still connected clients, client count = 3
+Shut down UDS service system complete

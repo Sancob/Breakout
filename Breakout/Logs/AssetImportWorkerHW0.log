@@ -237,3 +237,291 @@ Memory consumption went from 307.5 MB to 304.5 MB.
 Total: 8.553200 ms (FindLiveObjects: 0.480700 ms CreateObjectMapping: 0.113500 ms MarkObjects: 6.849500 ms  DeleteObjects: 0.896300 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:20:19.0159313Z
+  Time since last request: 25345.85221530000126 seconds.
+  importAddress: GUID: e3174f53fa0b81d4ba0a9ba675dbf155 - Path: Assets/Materials - Importer: PreviewImporter
+Importing 'GUID: e3174f53fa0b81d4ba0a9ba675dbf155 - Path: Assets/Materials - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e3174f53fa0b81d4ba0a9ba675dbf155' -> (Import Result ID: '5a2092bc0c9ee818532f559e6c72e9c5') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=41042f3284531e97e6e1c9e54f12f30a DependenciesID=00867dc701a175dfb4616408f8f29a82 StaticDependenciesID=425aec80b6b0fd2c184f58dd3a9edb00 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:20:20.1139724Z
+  Time since last request: 1.0228589 seconds.
+  importAddress: GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter
+Importing 'GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 00000000000000001000000000000000' -> (Import Result ID: 'e7deeb2551deae0121fd5a6b039aae71') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=923ecb25fcaecb4cb3c936046707f967 DependenciesID=e433eb2cc7fcfa398a42c02d690773b6 StaticDependenciesID=49809cc4be1468db50a967dd266d4b5e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.40 ms, found 3 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (2.9 MB). Loaded Objects now: 5552.
+Memory consumption went from 308.3 MB to 305.4 MB.
+Total: 32.156400 ms (FindLiveObjects: 1.061300 ms CreateObjectMapping: 0.600400 ms MarkObjects: 29.352100 ms  DeleteObjects: 0.743000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:20:28.7448201Z
+  Time since last request: 8.612255 seconds.
+  importAddress: GUID: 12abc23df2d7f7b4783bba8747450be3 - Path: Assets/Texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 12abc23df2d7f7b4783bba8747450be3 - Path: Assets/Texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 12abc23df2d7f7b4783bba8747450be3' -> (Import Result ID: 'c54275d16b45e422b2ac1577ef833371') in 0.082 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9d45a00e32c109a840b36f543f524b0 DependenciesID=6e56c4a57205ca5b17df8e46f5afb474 StaticDependenciesID=315720d1e54ec6a5e0d3e46b5e9efcbe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:20:38.2559697Z
+  Time since last request: 9.4166832 seconds.
+  importAddress: GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: PreviewImporter
+Importing 'GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 30f8a5802af18394db810b9231d0d08e' -> (Import Result ID: '36036b25a5a07a1b843be24917ee4ae8') in 0.095 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2d678a6da8394cb214fb3befc077843b DependenciesID=bae0df1e81665816559821b31d1392c5 StaticDependenciesID=5ee014e550e60a498954df33c08c58d3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:20:39.2441662Z
+  Time since last request: 0.8790314 seconds.
+  importAddress: GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 30f8a5802af18394db810b9231d0d08e' -> (Import Result ID: '83a3a07f1b1024cdc1e68a2dbaef741a') in 0.147 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6485f496c98f6576019e06b981ef0273 DependenciesID=0d74e57ef0c4581aabd8307b1a988719 StaticDependenciesID=a5e05c88b25c67954fdd070034dbe396 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:20:59.4694768Z
+  Time since last request: 20.0603864 seconds.
+  importAddress: GUID: 40e220d3a5a577b4baf353948b66d8c9 - Path: Assets/Prefabs/Bloque.prefab - Importer: PreviewImporter
+Importing 'GUID: 40e220d3a5a577b4baf353948b66d8c9 - Path: Assets/Prefabs/Bloque.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40e220d3a5a577b4baf353948b66d8c9' -> (Import Result ID: '35acae41a0bf7391500a5470b79685fc') in 0.471 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e731d8233cac07cafea727f3473d4ca4 DependenciesID=cc6ec945a4fae1316339f461b6ff80ca StaticDependenciesID=4d31acb849d79d9cbc0077ad30c775a2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:21:05.3323589Z
+  Time since last request: 5.379689 seconds.
+  importAddress: GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 30f8a5802af18394db810b9231d0d08e' -> (Import Result ID: 'c1ffd6d71dc40034be30751d406ed992') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7717dad7a8ba58897d93d8db5c2f6f0b DependenciesID=b09a945a3e3e49614b545ebe38cc6637 StaticDependenciesID=087472f4eabc4a98817ce6a3603a10d9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:21:07.3689978Z
+  Time since last request: 1.9826069 seconds.
+  importAddress: GUID: ab09877e2e707104187f6f83e2f62510 - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter
+Importing 'GUID: ab09877e2e707104187f6f83e2f62510 - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ab09877e2e707104187f6f83e2f62510' -> (Import Result ID: '9962caa4a0f7e69438846fef3e5c11a9') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39a7eb3f94a6a5b6171a14dafa83e11c DependenciesID=f7f4a4e420aa58311dace4dac8d96d6d StaticDependenciesID=ac82dfc0e2ecfd2c412cec47313963c9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:21:07.3896797Z
+  Time since last request: 0.0067335 seconds.
+  importAddress: GUID: 5e6cbd92db86f4b18aec3ed561671858 - Path: Assets/Settings/Mobile_RPAsset.asset - Importer: PreviewImporter
+Importing 'GUID: 5e6cbd92db86f4b18aec3ed561671858 - Path: Assets/Settings/Mobile_RPAsset.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5e6cbd92db86f4b18aec3ed561671858' -> (Import Result ID: 'd5567e1b16f88c5df1170e7b81db1d7a') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4e7363aa9abc889619739ecbddfb568 DependenciesID=d7c688c24318dc4bbcb144fe2b42a80a StaticDependenciesID=646fab5b0b795df979c512d54b794bb0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:21:07.4032284Z
+  Time since last request: 0.0004657 seconds.
+  importAddress: GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset - Importer: PreviewImporter
+Importing 'GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4b83569d67af61e458304325a23e5dfd' -> (Import Result ID: 'cee7ed7163a47ef768b7da676d20f2fa') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6cb6ecbf79c032dd7d21c6e16909c597 DependenciesID=2095208a184a8c1ba492831d9fea5281 StaticDependenciesID=db39f235e69ee630919494523982038e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:21:07.4140308Z
+  Time since last request: 0.0003405 seconds.
+  importAddress: GUID: f288ae1f4751b564a96ac7587541f7a2 - Path: Assets/Settings/PC_Renderer.asset - Importer: PreviewImporter
+Importing 'GUID: f288ae1f4751b564a96ac7587541f7a2 - Path: Assets/Settings/PC_Renderer.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f288ae1f4751b564a96ac7587541f7a2' -> (Import Result ID: 'bb464ca59b89070d921339b28155c2e7') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf1d972e72f56164a87928971a22787c DependenciesID=0e4c523830b4cbfb2bc4da4f73c7108b StaticDependenciesID=ea2d5624b4909efee48d208d857251ab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:21:07.4264407Z
+  Time since last request: 0.0003389 seconds.
+  importAddress: GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: PreviewImporter
+Importing 'GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 18dc0cd2c080841dea60987a38ce93fa' -> (Import Result ID: '79ec27159a9c8a1a5b7d07aba3f1f2d6') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9691795f80db41dbb7e60a41dca299bb DependenciesID=9a7fe5f6aa8e374d48cbf7d0958c6471 StaticDependenciesID=052bebd32b4a690b7ee463fa1d8870e6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:21:11.6578453Z
+  Time since last request: 4.2207957 seconds.
+  importAddress: GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: PreviewImporter
+Importing 'GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 30f8a5802af18394db810b9231d0d08e' -> (Import Result ID: '44e8296b0e4480885755fb8930d49fba') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad933b89dc1464ed0ff0ac3dcb2e801c DependenciesID=eb95ace47904a1a95de6f3a13a36aa8d StaticDependenciesID=f78dacbba34d950e3acf6730696bc45c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.12 ms, found 3 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (3.0 MB). Loaded Objects now: 5679.
+Memory consumption went from 331.7 MB to 328.8 MB.
+Total: 8.662500 ms (FindLiveObjects: 0.343200 ms CreateObjectMapping: 0.128400 ms MarkObjects: 7.376800 ms  DeleteObjects: 0.643100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:22:21.9667857Z
+  Time since last request: 70.2623371 seconds.
+  importAddress: GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '34e0fcc4e8edea1beb228fd0c3ddf82b') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dcaf3bec240bed6ef83074edd8ec0715 DependenciesID=624b66f399ba50a1cc421939aa97d902 StaticDependenciesID=c22bb945bd23159247e85444974a8c57 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.3173436Z
+  Time since last request: 89.3322391 seconds.
+  importAddress: GUID: e73a58f6e2794ae7b1b7e50b7fb811b0 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e73a58f6e2794ae7b1b7e50b7fb811b0 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e73a58f6e2794ae7b1b7e50b7fb811b0' -> (Import Result ID: '503d3f134953d7af3dded8239b047e5e') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d8a851e950d8ed20302efd608f9bb0e DependenciesID=184788a5fb4fccb9ae78b9a030b5fe20 StaticDependenciesID=fc2d459d5d8a1344874b4e5500f157cd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.3834104Z
+  Time since last request: 0.0134895 seconds.
+  importAddress: GUID: bc1ede39bf3643ee8e493720e4259791 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bc1ede39bf3643ee8e493720e4259791 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bc1ede39bf3643ee8e493720e4259791' -> (Import Result ID: '3a8fe25c68949742f120cae634c8ed99') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbd2ec0b77e8d38ca5cf1b8c083a86c6 DependenciesID=18b815cbff4fad796b90fee5653a44e0 StaticDependenciesID=c4bb745028783cc2281489e16969bde9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.4118923Z
+  Time since last request: 0.0005466 seconds.
+  importAddress: GUID: 85187c2149c549c5b33f0cdb02836b17 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 85187c2149c549c5b33f0cdb02836b17 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 85187c2149c549c5b33f0cdb02836b17' -> (Import Result ID: '9327bdbb66be40dc3e3a4b2c5cd43ea2') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e37ef259e5b10203c7e84b9bd8837998 DependenciesID=8e9e49222c4519b21ea0ef65d67d3732 StaticDependenciesID=fcce47948219d0a9ee7c08c205df31dd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.4430703Z
+  Time since last request: 0.0004368 seconds.
+  importAddress: GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Imported 'GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1' -> (Import Result ID: 'b676130418f595da14a02b2bb544028d') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4498ed9f3b3d4da1db940363af927716 DependenciesID=d98b11f60822628078440819c79398f9 StaticDependenciesID=f774458290eb7a3a8aebe36f72b00cc0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.4791553Z
+  Time since last request: 0.0006702 seconds.
+  importAddress: GUID: fade42e8bc714b018fac513c043d323b - Path: Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fade42e8bc714b018fac513c043d323b - Path: Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fade42e8bc714b018fac513c043d323b' -> (Import Result ID: '68432eda90afb482b53c93b29075f019') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1440829ce7be2c9085a074983de4e162 DependenciesID=8e5be2d01eab5e469b8ee9fc97481ca8 StaticDependenciesID=dfd2c637af78f9b67bc376c55652d2ee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.5052805Z
+  Time since last request: 0.0005591 seconds.
+  importAddress: GUID: e3265ab4bf004d28a9537516768c1c75 - Path: Assets/TextMesh Pro/Fonts/LiberationSans.ttf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e3265ab4bf004d28a9537516768c1c75 - Path: Assets/TextMesh Pro/Fonts/LiberationSans.ttf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e3265ab4bf004d28a9537516768c1c75' -> (Import Result ID: '00cfc4d127ba47d83028b9289ad6fb21') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1804e6739a6bc409c0d1e059ca27a04c DependenciesID=d81679b2eca3aecbd0ee808c90ec3878 StaticDependenciesID=6dda293e2b0de3e7b07592e107f5d679 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.5482313Z
+  Time since last request: 0.0004614 seconds.
+  importAddress: GUID: b5ab6cb89ffa7004ca59c01dddd06493 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b5ab6cb89ffa7004ca59c01dddd06493 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Imported 'GUID: b5ab6cb89ffa7004ca59c01dddd06493' -> (Import Result ID: '1dd2b78ecff4ad733228d01d997e88b1') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30071815182e487da82af3e54fcd6f1f DependenciesID=74a04d63e5eb0d7d0245bfd8c458b690 StaticDependenciesID=a0683d465296d043506301c52092bad4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.5773399Z
+  Time since last request: 0.0005356 seconds.
+  importAddress: GUID: a3d800b099a06e0478fb790c5e79057a - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a3d800b099a06e0478fb790c5e79057a - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a3d800b099a06e0478fb790c5e79057a' -> (Import Result ID: 'c4336253e3cdf5b176e652f285c1e9c7') in 0.389 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3056f0757b17681593a12ae280d5435 DependenciesID=894ab64ae84202e7175b6b393457f0b0 StaticDependenciesID=442fc457aee01e63fe2322ca200530cc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:51.9867933Z
+  Time since last request: 0.0001244 seconds.
+  importAddress: GUID: 8f586378b4e144a9851e7b34d9b748ee - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8f586378b4e144a9851e7b34d9b748ee - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8f586378b4e144a9851e7b34d9b748ee' -> (Import Result ID: '650edca3adbe74dbcdf26277d5d01840') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07113f643be0c871d2c53e6588e24899 DependenciesID=e8b9c7ae28b821b3949cd2debdf2d90a StaticDependenciesID=ff3b2ce013f640ffa930170dee7bc366 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:52.0519138Z
+  Time since last request: 0.0000257 seconds.
+  importAddress: GUID: f952c082cb03451daed3ee968ac6c63e - Path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f952c082cb03451daed3ee968ac6c63e - Path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f952c082cb03451daed3ee968ac6c63e' -> (Import Result ID: '1dc5a2f79b7d0bf4065f1338d59c8067') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd1097c38cf054b0c8b0d8ccc4e6f263 DependenciesID=0901650aadabb31513e30a0f378434b5 StaticDependenciesID=903e1dee60a4a5187d80f0f3192c122c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:52.0675542Z
+  Time since last request: 0.0003237 seconds.
+  importAddress: GUID: f7ada0af4f174f0694ca6a487b8f543d - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f7ada0af4f174f0694ca6a487b8f543d - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f7ada0af4f174f0694ca6a487b8f543d' -> (Import Result ID: 'd07d0f1d8393e87c89ddd3df6009932b') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=193fbe3e2910babe43f7962b5151e3e1 DependenciesID=25f00717492cd0e0b7c37b00153f983c StaticDependenciesID=65e5386c8bbaed134beab3ceaa3843fc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:52.0868904Z
+  Time since last request: 0.0004551 seconds.
+  importAddress: GUID: f54d1bd14bd3ca042bd867b519fee8cc - Path: Assets/TextMesh Pro - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f54d1bd14bd3ca042bd867b519fee8cc - Path: Assets/TextMesh Pro - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f54d1bd14bd3ca042bd867b519fee8cc' -> (Import Result ID: 'd47f2cc4d7b45bc1bc9d3645a97fdd78') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d7b0c99fdff724cdc9916bccdd63375 DependenciesID=869e37da398f0a16f5400818402e8aca StaticDependenciesID=531864a20cf5c91c3f01f74fc756604d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:52.1019077Z
+  Time since last request: 0.0004638 seconds.
+  importAddress: GUID: 79459efec17a4d00a321bdcc27bbc385 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 79459efec17a4d00a321bdcc27bbc385 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 79459efec17a4d00a321bdcc27bbc385' -> (Import Result ID: 'c095b23876ecf0c8417701d604d47491') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=696e7bba01f98cccbcd1c2965986011f DependenciesID=ae396809590dfa7c1ebf3f4681e41461 StaticDependenciesID=fa128d4da307148da83df7e4de07e3fd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:52.1363253Z
+  Time since last request: 0.000115 seconds.
+  importAddress: GUID: fe393ace9b354375a9cb14cdbbc28be4 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fe393ace9b354375a9cb14cdbbc28be4 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fe393ace9b354375a9cb14cdbbc28be4' -> (Import Result ID: 'de60620e812cefed3e799bbc85c617d1') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67899493429fa7e40fcd6a6cc4517a0a DependenciesID=bd6b348d8e7adec895f48e1d3e3f78db StaticDependenciesID=bf67252ef09ed227234e268f07d66dad 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-10T00:23:52.1511493Z
+  Time since last request: 0.0002395 seconds.
+  importAddress: GUID: 3f5b5dff67a942289a9defa416b206f3 - Path: Assets/TextMesh Pro/Resources/TMP Settings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3f5b5dff67a942289a9defa416b206f3 - Path: Assets/TextMesh Pro/Resources/TMP Settings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3f5b5dff67a942289a9defa416b206f3' -> (Import Result ID: 'e282bf66e49eec3e0ff533f7d308724f') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=731d18b93e6fa44caac13807ca569ed1 DependenciesID=e3b17a33925c27bfe420a1e02b344655 StaticDependenciesID=1cf83bc607e0bb698423104b086b7155 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
