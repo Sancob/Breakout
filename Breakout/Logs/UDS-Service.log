@@ -19,19 +19,16 @@ Initialising UDS system complete:
   - Command buffer size: 8192
   - Hashmap size: 4194304
 Starting Unity Data Store Application
-[Error] Failed to remove data for hash f3413a52cc2ec1dafcf972c6729daeb5. Failure received from service
-0x00007ff7e5bdce65 (Unity.DataStore) uds_wait_handle_complete
-0x00007ff7e5ba0075 (Unity.DataStore) uds_cleanup
-0x00007ff7e5b8ee6f (Unity.DataStore) 
-0x00007ff7e5b9015d (Unity.DataStore) 
-0x00007ff7e5b77395 (Unity.DataStore) 
-0x00007ff7e5b7681a (Unity.DataStore) 
-0x00007ff7e5b76aff (Unity.DataStore) 
-0x00007ff7e5b728b5 (Unity.DataStore) 
-0x00007ff7e5bf88f4 (Unity.DataStore) uds_wait_handle_complete
+[Error] Failed to remove data for hash 03d3da6a1792256eb5b88164a1350a83. Failure received from service
+0x00007ff6b945ce65 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff6b9420075 (Unity.DataStore) uds_cleanup
+0x00007ff6b940ee6f (Unity.DataStore) 
+0x00007ff6b941015d (Unity.DataStore) 
+0x00007ff6b93f7395 (Unity.DataStore) 
+0x00007ff6b93f681a (Unity.DataStore) 
+0x00007ff6b93f6aff (Unity.DataStore) 
+0x00007ff6b93f28b5 (Unity.DataStore) 
+0x00007ff6b94788f4 (Unity.DataStore) uds_wait_handle_complete
 0x00007ffdc54adda7 (KERNEL32) BaseThreadInitThunk
 0x00007ffdc67f9c6c (ntdll) RtlUserThreadStart
 
-Unity Data Store Application Complete
-[Warning] Shutting down service while there are still connected clients, client count = 3
-Shut down UDS service system complete

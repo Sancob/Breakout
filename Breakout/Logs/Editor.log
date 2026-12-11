@@ -1,26 +1,26 @@
-VBCSCompilerPreWarmer: watching VBCSCompiler (PID 24916)
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 1156)
-VBCSCompiler prewarm took 87.48 ms
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 38256)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 29124)
+VBCSCompiler prewarm took 116.29 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-santi" at "2026-12-09T22:41:23.6163935Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-santi" at "2026-12-11T22:52:52.8327216Z"
 OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'es' Physical Memory: 24260 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-09T22:41:23Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 21444, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+Date: 2026-12-11T22:52:52Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16632, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              5c221d47c1304796879c6586e7b737f7
-  Correlation Id:          f2fce66b1a12e25565c37a5b64782820
-  External correlation Id: 8019412620722304165
+  Session Id:              d25bb437e26e4de99adf08660b8b08f5
+  Correlation Id:          526441a8566e93a3dc8360d71b75612e
+  External correlation Id: 8362113560106185857
   Machine Id:              tR/DSwESzl4tlMogvO7KX1l4JVc=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-santi" (connect: 0.00s, validation: 0.00s, handshake: 0.52s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-santi-notifications" at "2026-12-09T22:41:24.1423957Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-santi" (connect: 0.00s, validation: 0.00s, handshake: 0.26s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-santi-notifications" at "2026-12-11T22:52:53.0998479Z"
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token xqxvAah18B...
+[Licensing::Module] Successfully updated the access token dCpbKiIFJX...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 4673700826749-UnityPersXXXX
@@ -29,7 +29,7 @@ Date: 2026-12-09T22:41:23Z
   Expiration: Unlimited
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 0.54s
+[Licensing::Module] Licensing Background thread has ended after 0.30s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe
@@ -43,9 +43,9 @@ production
 -licensingIpc
 LicenseClient-santi
 -hubSessionId
-2e73d3bd-8d94-4646-a25a-ed4617036d98
+603dddb8-79bc-4833-b3c1-26ac02afe5c8
 -accessToken
-xqxvAah18BsBhL-yxd9YTVJ48qiU-rlUxn5xWFHhsIk004f
+dCpbKiIFJXbI4RAs3ZZyovwd0ari52vefSha8lZIzko004f
 Successfully changed project path to: C:\Repositorios\Breakout\Breakout
 C:/Repositorios/Breakout/Breakout
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -85,16 +85,16 @@ C:/Repositorios/Breakout/Breakout
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [5764]  Target information:
+Player connection [12916]  Target information:
 
-Player connection [5764]  * "[IP] 192.168.1.42 [Port] 55504 [Flags] 2 [Guid] 2358342914 [EditorId] 2358342914 [Version] 1048832 [Id] WindowsEditor(7,Compu) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [12916]  * "[IP] 192.168.1.42 [Port] 55504 [Flags] 2 [Guid] 356281519 [EditorId] 356281519 [Version] 1048832 [Id] WindowsEditor(7,Compu) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [5764] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [5764] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [12916] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [12916] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-25444" after 0.2 seconds.
+[Package Manager] Connected to IPC stream "Upm-33312" after 0.4 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 Initialising UDS system complete:
@@ -110,6 +110,7 @@ Unity Data Store artifact dir = Library/DataStore, working dir = C:/Repositorios
 Unity Data Store running and initialised
 Got setting from build profile YAML, name `m_BuildTarget`, value `19`
 Got setting from build profile YAML, name `m_Subtarget`, value `2`
+Refreshing native plugins compatible for Editor in 2.42 ms, found 0 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -141,37 +142,37 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56444
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56312
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.513277 seconds.
+Registered in 0.468529 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  2.241 seconds
-Domain Reload Profiling: 6339ms
-	BeginReloadAssembly (420ms)
+- Finished resetting the current domain, in  2.416 seconds
+Domain Reload Profiling: 6286ms
+	BeginReloadAssembly (410ms)
 		CreateAndSetChildDomain (19ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (332ms)
-	initialDomainReloadingComplete (975ms)
-	LoadAllAssembliesAndSetupDomain (2361ms)
-		LoadAssemblies (394ms)
-		TypeCache.Refresh (2226ms)
-			TypeCache.ScanAssembly (1866ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (315ms)
+	initialDomainReloadingComplete (787ms)
+	LoadAllAssembliesAndSetupDomain (2348ms)
+		LoadAssemblies (384ms)
+		TypeCache.Refresh (2205ms)
+			TypeCache.ScanAssembly (1750ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (2243ms)
+	FinalizeReload (2418ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (3ms)
 			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (159ms)
-			ProcessInitializeOnLoadAttributes (132ms)
-			ProcessInitializeOnLoadMethodAttributes (866ms)
+			BeforeProcessingInitializeOnLoad (153ms)
+			ProcessInitializeOnLoadAttributes (151ms)
+			ProcessInitializeOnLoadMethodAttributes (883ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -236,111 +237,120 @@ Application.AssetDatabase Initial Refresh Start
     com.unity.ext.nunit@2.1.0 (location: C:\Repositorios\Breakout\Breakout\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
     com.unity.test-framework.performance@6.6.0 (location: C:\Repositorios\Breakout\Breakout\Library\PackageCache\com.unity.test-framework.performance@e8b39e3ef3d9)
 [Subsystems] No new subsystems found in resolved package list.
-[Package Manager] Done registering packages in 0.02 seconds
+[Package Manager] Done registering packages in 0.04 seconds
 Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Repositorios/Breakout/Breakout
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aEDbg.dag.json" "Library/Bee/1900b0aEDbg-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+ExitCode: 4 Duration: 0s415ms
+WorkingDir: C:/Repositorios/Breakout/Breakout
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aEDbg-inputdata.json
+*** Tundra requires additional run (0.31 seconds), 0 items updated, 464 evaluated
+ExitCode: 0 Duration: 4s759ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aEDbg.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aEDbg.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
 WorkingDir: C:/Repositorios/Breakout/Breakout
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
-ExitCode: 0 Duration: 1s67ms
+ExitCode: 0 Duration: 4s115ms
+Finished compiling graph: 803 nodes, 14731 flattened edges (12555 ToBuild, 118 ToUse), maximum node priority 897
+[629/800    0s] Csc Library/Bee/artifacts/1900b0aEDbg.dag/Assembly-CSharp.dll (+2 others)
 [631/800    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (0.95 seconds), 1 items updated, 800 evaluated
-AssetDatabase: script compilation time: 2.660681s
+*** Tundra build success (4.07 seconds), 2 items updated, 800 evaluated
+AssetDatabase: script compilation time: 11.030294s
 Begin MonoManager ReloadAssembly
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 72.53 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 71.80 ms, found 3 plugins.
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.222 seconds
-Domain Reload Profiling: 4539ms
-	BeginReloadAssembly (455ms)
-		DisableScriptedObjects (61ms)
-		CreateAndSetChildDomain (185ms)
-	RebuildCommonClasses (11ms)
-	RebuildNativeTypeToScriptingClass (17ms)
-	initialDomainReloadingComplete (85ms)
-	LoadAllAssembliesAndSetupDomain (2748ms)
-		LoadAssemblies (2441ms)
-		TypeCache.Refresh (141ms)
-			TypeCache.ScanAssembly (131ms)
-		AnalyzeDomain (63ms)
-			BuildScriptInfoCaches (57ms)
-			ResolveRequiredComponents (4ms)
-	FinalizeReload (1223ms)
+- Finished resetting the current domain, in  1.229 seconds
+Domain Reload Profiling: 4708ms
+	BeginReloadAssembly (480ms)
+		DisableScriptedObjects (71ms)
+		CreateAndSetChildDomain (177ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (97ms)
+	LoadAllAssembliesAndSetupDomain (2867ms)
+		LoadAssemblies (2562ms)
+		TypeCache.Refresh (146ms)
+			TypeCache.ScanAssembly (135ms)
+		AnalyzeDomain (66ms)
+			BuildScriptInfoCaches (61ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (1230ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (125ms)
-			ProcessInitializeOnLoadAttributes (378ms)
-			ProcessInitializeOnLoadMethodAttributes (89ms)
-			AfterProcessingInitializeOnLoad (13ms)
-		AwakeInstancesAfterBackupRestoration (24ms)
+			BeforeProcessingInitializeOnLoad (127ms)
+			ProcessInitializeOnLoadAttributes (386ms)
+			ProcessInitializeOnLoadMethodAttributes (88ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
 Starting new worker id: 0 with log in C:/Repositorios/Breakout/Breakout/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=f8ccbea2d757b0f4ca304e7ce198f0ae): Total: 15.808 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=daa10c8bd1a4e124bb0aa70104e6ac37): Total: 24.729 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=9547 ms
-		Asset DB Callback time: managed=43 ms, native=47 ms
-		Scripting: domain reloads=1, domain reload time=3396 ms, compile time=2663 ms, other=110 ms
-		Project Asset Count: scripts=1081, non-scripts=2092
+		Asset DB Process Time: managed=0 ms, native=9913 ms
+		Asset DB Callback time: managed=44 ms, native=67 ms
+		Scripting: domain reloads=1, domain reload time=3566 ms, compile time=11033 ms, other=104 ms
+		Project Asset Count: scripts=1088, non-scripts=2130
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 49.977ms
-	ApplyChangesToAssetFolders: 1.034ms
-	Scan: 178.536ms
-	Collect global state as custom dependencies: 35.870ms
-	CategorizeScriptCompilationAssets: 1879.030ms
-	ProcessAssetsWithTransientArtifactChanges: 71.762ms
-	CategorizeAssets: 45.407ms
-	CompileScripts: 2663.053ms
-	ImportOutOfDateAssets: 1318.482ms (1302.236ms without children)
-		ReloadNativeAssets: 0.052ms
-		UnloadImportedAssets: 0.807ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.936ms
-		ImportSchedulerStart: 14.447ms
-	PostProcessAllAssets: 43.382ms
-		MonoPostProcessAllAssets: 43.295ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.094ms
-			SyncVS.PostprocessSyncProject 4.559ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.067ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.866ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.939ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.788ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.487ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.312ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.223ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.212ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.180ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.179ms
-	UnloadStreamsBegin: 2.271ms
-	PersistCurrentRevisions: 0.078ms
-	GenerateScriptTypeHashes: 1.341ms
-	GenerateScriptTypeSerializationHashes: 2.519ms
-	Untracked: 9472.917ms
+	InvokePackagesCallback: 70.403ms
+	ApplyChangesToAssetFolders: 1.115ms
+	Scan: 139.761ms
+	Collect global state as custom dependencies: 32.958ms
+	CategorizeScriptCompilationAssets: 1906.911ms
+	ProcessAssetsWithTransientArtifactChanges: 65.150ms
+	CategorizeAssets: 47.646ms
+	CompileScripts: 11032.581ms
+	ImportOutOfDateAssets: 1332.769ms (1311.723ms without children)
+		ReloadNativeAssets: 0.226ms
+		UnloadImportedAssets: 0.751ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.752ms
+		ImportSchedulerStart: 19.314ms
+	PostProcessAllAssets: 44.857ms
+		MonoPostProcessAllAssets: 44.747ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 18.116ms
+			SyncVS.PostprocessSyncProject 5.665ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.165ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.549ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.026ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.999ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.447ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.401ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.328ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.268ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.227ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.178ms
+	UnloadStreamsBegin: 2.441ms
+	PersistCurrentRevisions: 0.113ms
+	GenerateScriptTypeHashes: 1.415ms
+	GenerateScriptTypeSerializationHashes: 2.618ms
+	Untracked: 10012.352ms
 
 Application.AssetDatabase Initial Refresh End
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Scanning for USB devices : 6.929ms
+Scanning for USB devices : 4.662ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-Breakout
-Unloading 26 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/SampleScene.unity'
-	Deserialize:            13.080 ms
-	Integration:            26.616 ms
-	Integration of assets:  0.003 ms
-	Thread Wait Time:       0.023 ms
-	Total Operation Time:   39.722 ms
-Unloading 4640 unused Assets / (7.6 MB). Loaded Objects now: 5771.
-Memory consumption went from 398.6 MB to 391.0 MB.
-Total: 11.252900 ms (FindLiveObjects: 0.443700 ms CreateObjectMapping: 0.158100 ms MarkObjects: 7.283600 ms  DeleteObjects: 3.014800 ms)
+	Deserialize:            59.284 ms
+	Integration:            121.181 ms
+	Integration of assets:  3.854 ms
+	Thread Wait Time:       0.017 ms
+	Total Operation Time:   184.337 ms
+Unloading 4640 unused Assets / (7.8 MB). Loaded Objects now: 5848.
+Memory consumption went from 405.6 MB to 397.8 MB.
+Total: 12.304900 ms (FindLiveObjects: 0.453000 ms CreateObjectMapping: 0.164400 ms MarkObjects: 8.360300 ms  DeleteObjects: 2.996900 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
-Worker ready: AssetImportWorkerHW0 0
 [LAYOUT] About to save layout C:\Repositorios\Breakout\Breakout\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/santi/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
 [MODES] ModeService[default].InitializeCurrentMode
@@ -349,481 +359,318 @@ This project uses Input Manager, which is marked for deprecation. To manage inpu
 <RI> Initializing input.
 Using Windows.Gaming.Input
 <RI> Input initialized.
-[Project] Loading completed in 39.519 seconds
-	Project init time: 				37.691 seconds
+[Project] Loading completed in 48.544 seconds
+	Project init time: 				46.408 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.244 seconds
-		Asset Database init time: 		0.851 seconds
-		Global illumination init time: 	0.014 seconds
-		Assemblies load time: 			15.341 seconds
-		Unity extensions init time: 	0.023 seconds
-		Asset Database refresh time: 	15.809 seconds
-	Scene opening time: 			1.465 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796856123023,"processId":25444,"projectLoad":39.519029599999996,"projectInit":37.6908926,"templateInit":0.0,"packageManagerInit":0.243901,"assetDatabaseInit":0.8510326,"globalIlluminationInit":0.013788,"assembliesLoad":15.340872,"unityExtensionsInit":0.0227917,"assetDatabaseRefresh":15.8085119,"sceneOpening":1.4651617}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796856123023,"processId":25444,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
-Created GICache directory at C:/Users/santi/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.026s, timestamps: [41.241 - 41.267]
+		Package Manager init time: 		0.384 seconds
+		Asset Database init time: 		1.209 seconds
+		Global illumination init time: 	0.017 seconds
+		Assemblies load time: 			14.466 seconds
+		Unity extensions init time: 	0.025 seconds
+		Asset Database refresh time: 	24.730 seconds
+	Scene opening time: 			1.619 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797029621222,"processId":33312,"projectLoad":48.543522200000005,"projectInit":46.4080657,"templateInit":0.0,"packageManagerInit":0.3836673,"assetDatabaseInit":1.2091324,"globalIlluminationInit":0.0168947,"assembliesLoad":14.46625,"unityExtensionsInit":0.0246556,"assetDatabaseRefresh":24.7302236,"sceneOpening":1.619068}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797029621223,"processId":33312,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Worker ready: AssetImportWorkerHW0 0
+Created GICache directory at C:/Users/santi/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.041s, timestamps: [50.487 - 50.528]
+[Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "xqxvAah1"... (expires: 2026-12-10T00:39:58Z)
-[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Successfully updated access token: "dCpbKiIF"... (expires: 2026-12-12T00:52:04Z)
+Curl error 6: Could not resolve host: api.unity.com
 UPID Received '4b85886c-37cb-4324-9e22-25bfcb35f8d0'.
 [Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=fa0eaeb396455c94db97c9d0013e1605): Total: 0.091 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+TrimDiskCacheJob: Current cache size 22mb
 Start Indexing on Editor startup
 [Indexing] Starting Initial Indexing for Assets
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            1.658 ms
-	Integration:            64.762 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.013 ms
-	Total Operation Time:   66.436 ms
-Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            1.198 ms
-	Integration:            27.894 ms
-	Integration of assets:  0.003 ms
-	Thread Wait Time:       0.014 ms
-	Total Operation Time:   29.110 ms
-Unloading 10 unused Assets / (249.5 KB). Loaded Objects now: 6891.
-Memory consumption went from 0.57 GB to 0.57 GB.
-Total: 18.011800 ms (FindLiveObjects: 0.519300 ms CreateObjectMapping: 0.194000 ms MarkObjects: 16.750100 ms  DeleteObjects: 0.385200 ms)
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '9dc5f130f272a12394872d3ad41fc24f') in 0.055 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=633563cfa33fe7e9031e43e467a993e9 DependenciesID=ecef9792f9097d63a3c096f016715118 StaticDependenciesID=a2481899a27238a63e331087d95d3b5a 
+Importing 'GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png' with importer (TextureImporter)
+Imported 'GUID: 2a3aa43a477e2b04b9a91251b4750e0d' -> (Import Result ID: '54e94fde7964b0a0a1292c11631b953e') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e6922e262e958823906ed3c6ca2a5825 DependenciesID=d57852ffbe7d9ce7d1a1399ce0c5c7e7 StaticDependenciesID=f04ddbdf0453168afbb29b662600d165 
+Refreshing native plugins compatible for Editor in 3.80 ms, found 3 plugins.
 
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.834 ms
-	Integration:            21.549 ms
-	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.017 ms
-	Total Operation Time:   22.402 ms
-TrimDiskCacheJob: Current cache size 22mb
-Colisión con la bola
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-Bloque:OnCollisionEnter (UnityEngine.Collision) (at Assets/Scripts/Bloque.cs:29)
-UnityEngine.Physics:SendOnCollisionEnter (UnityEngine.Component,UnityEngine.Collision)
-UnityEngine.Physics:ReportContacts (Unity.Collections.NativeArray`1/ReadOnly<UnityEngine.ContactPairHeader>)
-UnityEngine.Physics:OnSceneContact (UnityEngine.PhysicsScene,intptr,int)
-
-(Filename: Assets/Scripts/Bloque.cs Line: 29)
-
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.706 ms
-	Integration:            19.938 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.019 ms
-	Total Operation Time:   20.664 ms
-Unloading 77 unused Assets / (17.0 MB). Loaded Objects now: 6934.
-Memory consumption went from 0.60 GB to 0.58 GB.
-Total: 17.965200 ms (FindLiveObjects: 0.479900 ms CreateObjectMapping: 0.097200 ms MarkObjects: 13.909800 ms  DeleteObjects: 3.317100 ms)
-
-Asset Pipeline Refresh (id=a6f5cbab9e316d84a8a95dcfe0c2fa52): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=f285c66faf6249648ab8dfdc3306750c): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=50097385dcb54bb4a82b6e3d67fa22de): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.734 ms
-	Integration:            22.279 ms
-	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.011 ms
-	Total Operation Time:   23.027 ms
-Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.679 ms
-	Integration:            19.072 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.030 ms
-	Total Operation Time:   19.783 ms
-Unloading 6 unused Assets / (309.0 KB). Loaded Objects now: 6952.
-Memory consumption went from 0.58 GB to 0.58 GB.
-Total: 15.413500 ms (FindLiveObjects: 0.700900 ms CreateObjectMapping: 0.134700 ms MarkObjects: 14.340500 ms  DeleteObjects: 0.044200 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=d8cf02abd2c0d9c40bbbbbeefaeec075): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=20ec105af0b2dd24a9d1f3b4bd91f906): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=3145c50800c7f1f4aabba1823fd2cfb1): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=2fb078cabc722c54da77a2a7d093af32): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=3bc21a3c400c4474c889bf97a2de9e32): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=cdc71cba95ee4d24e8736e58fbe8f7d5): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=b46023868eeaa7d43b76ab2af29f0e52): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=17c7f9e014368d0498781ef4c523e3c6): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=c7d6d91db892c544885de7d71bf48cd3): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=54f343c901e80154f9274d8ba4ea8b71): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=505c184ce150258429aff6a00e864fb6): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=b6336f1c74fbd3b45abe0b35f2f52730): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=30f8871c1e6cc9748a213f17ccabc890): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=bd8912d7382c3344c8d97e12050d8155): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=1d884ee6cc5c2dc428b0e28e357984c9): Total: 0.023 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=53752625afdd677439a05f9e582cd16b): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Asset Pipeline Refresh (id=d664b00d0869dbe4d8d748cc34acec38): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=7db9ab373a26461469c9916a9e3880b8): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=cafef4c1f8fc1624c9dfcac5c0c2d360): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=97ecd910b52a1b94580aac5853513f3a): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=74dc968f4cf9255469919ecab70b690c): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=6426ca961bedd08429dc5057cdc105f8): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Starting new worker id: 1 with log in C:/Repositorios/Breakout/Breakout/Logs/AssetImportWorkerHW1.log
-[Worker0] Imported GUID: e3174f53fa0b81d4ba0a9ba675dbf155 - Path: Assets/Materials - Importer: PreviewImporter -> (ImportResultId: '5a2092bc0c9ee818532f559e6c72e9c5') in 0.0743679 seconds
-[Worker0] Imported GUID: 00000000000000001000000000000000 - Path: Assets - Importer: PreviewImporter -> (ImportResultId: 'e7deeb2551deae0121fd5a6b039aae71') in 0.0184548 seconds
-Worker ready: AssetImportWorkerHW1 1
-Importing 'GUID: 12abc23df2d7f7b4783bba8747450be3 - Path: Assets/Texture' with importer (DefaultImporter)
-Imported 'GUID: 12abc23df2d7f7b4783bba8747450be3' -> (Import Result ID: '6532613a3899a3939b486dcd29765788') in 0.017 seconds [static dependencies only]. Details - ImportResultOutputID=9628db3108453a1c27acbce691cda698 DependenciesID=b7c15da785ff61e62a7e6f3dacf8fae2 StaticDependenciesID=a181fc0a6f6261d8bcb2ad81749738dc 
-Refreshing native plugins compatible for Editor in 2.48 ms, found 3 plugins.
-Asset Pipeline Refresh (id=85aed61c9f76119439f816a5b68a5cb1): Total: 0.169 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[Worker1] Imported GUID: 12abc23df2d7f7b4783bba8747450be3 - Path: Assets/Texture - Importer: PreviewImporter -> (ImportResultId: 'b9fc6bdc3fae375398acfc9fe1efdd8d') in 0.0226353 seconds
-[Worker0] Imported GUID: 12abc23df2d7f7b4783bba8747450be3 - Path: Assets/Texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c54275d16b45e422b2ac1577ef833371') in 0.0943062 seconds
-Importing 'GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png' with importer (TextureImporter)
-Imported 'GUID: 30f8a5802af18394db810b9231d0d08e' -> (Import Result ID: 'edd699fd7279c2db16c822ae4d22616a') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=328f89531adb5c047b825203abbe1a96 DependenciesID=87ff1928b65ec59f96c7c1aeb6c5255f StaticDependenciesID=6c06e9974cc32edd08a16f414189e81f 
-Refreshing native plugins compatible for Editor in 2.78 ms, found 3 plugins.
-Asset Pipeline Refresh (id=032267080bd6cda4aa375a361de69b48): Total: 0.125 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-[Worker0] Imported GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: PreviewImporter -> (ImportResultId: '36036b25a5a07a1b843be24917ee4ae8') in 0.1089572 seconds
-[Worker0] Imported GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '83a3a07f1b1024cdc1e68a2dbaef741a') in 0.1647198 seconds
-Asset Pipeline Refresh (id=dd2bd13ebb05ab743a652d0daa3774ab): Total: 0.018 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=83b840b06411c3e4bb3629ccdfe92487): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=46a0de460ed82094d9a411ede29f4b06): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Worker0] Imported GUID: 40e220d3a5a577b4baf353948b66d8c9 - Path: Assets/Prefabs/Bloque.prefab - Importer: PreviewImporter -> (ImportResultId: '35acae41a0bf7391500a5470b79685fc') in 0.48144 seconds
-Importing 'GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png' with importer (TextureImporter)
-Imported 'GUID: 30f8a5802af18394db810b9231d0d08e' -> (Import Result ID: '53b9566b7efd1cd7844361fe06fc3cfe') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4f614ba53aba9870dfc5f68b3f15d88 DependenciesID=f8eff74112045ca9e29787095569ccd5 StaticDependenciesID=1907dbba82fb927b2e2b1375c69719b4 
-Refreshing native plugins compatible for Editor in 2.37 ms, found 3 plugins.
-Asset Pipeline Refresh (id=41c396e900d61ae49bfc0b1c62a1c1e7): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[Worker0] Imported GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c1ffd6d71dc40034be30751d406ed992') in 0.0538518 seconds
-Asset Pipeline Refresh (id=ae3ecaabb9a30ac41b59896f17b5386b): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Worker0] Imported GUID: ab09877e2e707104187f6f83e2f62510 - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter -> (ImportResultId: '9962caa4a0f7e69438846fef3e5c11a9') in 0.0137919 seconds
-[Worker0] Imported GUID: 5e6cbd92db86f4b18aec3ed561671858 - Path: Assets/Settings/Mobile_RPAsset.asset - Importer: PreviewImporter -> (ImportResultId: 'd5567e1b16f88c5df1170e7b81db1d7a') in 0.0129134 seconds
-[Worker0] Imported GUID: 4b83569d67af61e458304325a23e5dfd - Path: Assets/Settings/PC_RPAsset.asset - Importer: PreviewImporter -> (ImportResultId: 'cee7ed7163a47ef768b7da676d20f2fa') in 0.0103541 seconds
-[Worker1] Imported GUID: 65bc7dbf4170f435aa868c779acfb082 - Path: Assets/Settings/Mobile_Renderer.asset - Importer: PreviewImporter -> (ImportResultId: '4619334a13d43737aa2e1e0c0b309b60') in 0.0380104 seconds
-[Worker0] Imported GUID: f288ae1f4751b564a96ac7587541f7a2 - Path: Assets/Settings/PC_Renderer.asset - Importer: PreviewImporter -> (ImportResultId: 'bb464ca59b89070d921339b28155c2e7') in 0.0119574 seconds
-[Worker1] Imported GUID: 10fc4df2da32a41aaa32d77bc913491c - Path: Assets/Settings/SampleSceneProfile.asset - Importer: PreviewImporter -> (ImportResultId: '322169848634f930c4e6de1aabfa79ef') in 0.0122155 seconds
-[Worker0] Imported GUID: 18dc0cd2c080841dea60987a38ce93fa - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: PreviewImporter -> (ImportResultId: '79ec27159a9c8a1a5b7d07aba3f1f2d6') in 0.0105108 seconds
-[Worker0] Imported GUID: 30f8a5802af18394db810b9231d0d08e - Path: Assets/Texture/Captura de pantalla 2026-12-09 192004.png - Importer: PreviewImporter -> (ImportResultId: '44e8296b0e4480885755fb8930d49fba') in 0.046447 seconds
-Asset Pipeline Refresh (id=17b3d2c812f2ce4439c3de3a678c2e3d): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=b7ca6bd2307688647aa7774b0b9ca068): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=871aa6cdf684d0d4297acdf3a7e12155): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=cdeefe6390a80a242babaf65de2b08f9): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
-Refreshing native plugins compatible for Editor in 2.83 ms, found 3 plugins.
-Asset Pipeline Refresh (id=f1a33593d7ffcc04cb789a07e2b3a041): Total: 0.024 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'ece7e990ab6615ef4b6949a00a65f861') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=8f005949e091243642985ece5f5fa646 StaticDependenciesID=40ff712a3c32dcae03eb420b20268005 
-Refreshing native plugins compatible for Editor in 2.33 ms, found 3 plugins.
-Asset Pipeline Refresh (id=c52e7a0dad694934999a59dd6162ed67): Total: 0.050 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '34e0fcc4e8edea1beb228fd0c3ddf82b') in 0.0181633 seconds
-Asset Pipeline Refresh (id=600524700e6e81c41b92cf8447867a6d): Total: 0.016 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=0e210bf850775c942b81473681a77f74): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Importing 'GUID: f54d1bd14bd3ca042bd867b519fee8cc - Path: Assets/TextMesh Pro' with importer (DefaultImporter)
-Imported 'GUID: f54d1bd14bd3ca042bd867b519fee8cc' -> (Import Result ID: '8712daf9d3b95c72f186e30662b78988') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=07d54fd0b42542d364c57c8100cd7673 DependenciesID=81e348e08cfbf683260fce8968e354dc StaticDependenciesID=141731b302ee35f3505a729e05f04825 
-Importing 'GUID: 243e06394e614e5d99fab26083b707fa - Path: Assets/TextMesh Pro/Resources' with importer (DefaultImporter)
-Imported 'GUID: 243e06394e614e5d99fab26083b707fa' -> (Import Result ID: 'dba7fb4c2c9724c420a5231d03295920') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=337f7928f0a9e6d09ca17b3d2cadb9ff DependenciesID=34bb55da82317cbac54bff677ae4878c StaticDependenciesID=3af243cbefaac330f75f021e99720af8 
-Importing 'GUID: e9f693669af91aa45ad615fc681ed29f - Path: Assets/TextMesh Pro/Shaders' with importer (DefaultImporter)
-Imported 'GUID: e9f693669af91aa45ad615fc681ed29f' -> (Import Result ID: '8fcfbf574434906d6d183d24c485e008') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e1a435da0e5a5132786c0692b655407b DependenciesID=0b779fab10f1da1f9c506a0e3ecf95bd StaticDependenciesID=212a099e704a75a37522cb1bf52f8800 
-Importing 'GUID: 6ab70aee4d56447429c680537fbf93ed - Path: Assets/TextMesh Pro/Fonts' with importer (DefaultImporter)
-Imported 'GUID: 6ab70aee4d56447429c680537fbf93ed' -> (Import Result ID: 'dfa207cbd2e4fc08f2fce45ce3fbe99f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=31a627b057c18a7022d98fc12eca437c DependenciesID=23756c0753be09958db7288b25e21b61 StaticDependenciesID=0ce0e8244de9f62eb32ae67cd1fdab53 
-Importing 'GUID: 731f1baa9d144a9897cb1d341c2092b8 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials' with importer (DefaultImporter)
-Imported 'GUID: 731f1baa9d144a9897cb1d341c2092b8' -> (Import Result ID: 'e8c3b288ed6b269d0dc4d3be481fc93f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=be71128b6e507064624e3531fc1104be DependenciesID=4772e1d0687cb4bfea2c68d6962b0f1d StaticDependenciesID=dbf992900be276aa47360e1afab0bad9 
-Importing 'GUID: 4aecb92fff08436c8303b10eab8da368 - Path: Assets/TextMesh Pro/Resources/Style Sheets' with importer (DefaultImporter)
-Imported 'GUID: 4aecb92fff08436c8303b10eab8da368' -> (Import Result ID: 'a91670a3ee9aa5653f7eb418413d0be1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=654d6535d746c387e871080dd73d0049 DependenciesID=2bb88bdd738d6c036d0d42aa021852a4 StaticDependenciesID=ccf1d065662f39f93ebc99c8b6bdad8b 
-Importing 'GUID: 407bc68d299748449bbf7f48ee690f8d - Path: Assets/TextMesh Pro/Shaders/TMPro.cginc' with importer (ShaderIncludeImporter)
-Imported 'GUID: 407bc68d299748449bbf7f48ee690f8d' -> (Import Result ID: 'd227f2dd508ce61a689b34921e048c35') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=46a1927eb95741484c2d104891d14e5e DependenciesID=b4ff306b5e1616d41a9fb0ccb124ba0b StaticDependenciesID=eec1547f024763f4eab6bf4290b5a3da 
-Importing 'GUID: c334973cef89a9840b0b0c507e0377ab - Path: Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc' with importer (ShaderIncludeImporter)
-Imported 'GUID: c334973cef89a9840b0b0c507e0377ab' -> (Import Result ID: '941ca3ab0f2c9c9712307cd2f3bf3666') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=927d0fffe06b84ba422840e2831f6165 DependenciesID=75024ca808231fb9c3256a9b4e6aa291 StaticDependenciesID=d219936ba5ad2c559469fd2392b77617 
-Importing 'GUID: 96de908384869cd409c75efa351d5edf - Path: Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl' with importer (ShaderIncludeImporter)
-Imported 'GUID: 96de908384869cd409c75efa351d5edf' -> (Import Result ID: '54d83cc44a8d97ce8a0874e3ab654a3a') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=d6f60797eddd41edf5a61b71d05d4077 DependenciesID=202b3b66ba46548fb1ef5dcfad2c1bc1 StaticDependenciesID=7f201b7190e8d0ac2d22cc6f9e6c8a71 
-Importing 'GUID: 3997e2241185407d80309a82f9148466 - Path: Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc' with importer (ShaderIncludeImporter)
-Imported 'GUID: 3997e2241185407d80309a82f9148466' -> (Import Result ID: '6fe094437061bd298fd555aade7610c3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c25f0464bdc49b204f1022ec115aee10 DependenciesID=8275019b884c6de5fced4d68339c67f9 StaticDependenciesID=d762073601b2acefe9900f689fc2f9a3 
-Importing 'GUID: d930090c0cd643c7b55f19a38538c162 - Path: Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc' with importer (ShaderIncludeImporter)
-Imported 'GUID: d930090c0cd643c7b55f19a38538c162' -> (Import Result ID: '3cb6cfc362a63fcfa483ba7595f09283') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=dfcddd3eeb30280548e7170739efda9b DependenciesID=6ec92dc8079733725bf7308024edd48c StaticDependenciesID=efce7f45d5ff52a2617d5a5a68bed86e 
-Importing 'GUID: a02a7d8c237544f1962732b55a9aebf1 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader' with importer (ShaderImporter)
-Imported 'GUID: a02a7d8c237544f1962732b55a9aebf1' -> (Import Result ID: '617718b13e88095a219b494dcb2c76fd') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9da4d99d64ee918f939dd52f68d68a92 DependenciesID=6b6db631e6c49f8e14ca7a82c409f1ee StaticDependenciesID=aba77a95c07a63c3eb5d7edd7ecbb2e4 
-Importing 'GUID: 0178fcb869bafef4690d177d31d17db8 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader' with importer (ShaderImporter)
-Imported 'GUID: 0178fcb869bafef4690d177d31d17db8' -> (Import Result ID: '9e78cac253667ac6dc8d8c8d838ee5c8') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62f4ea8677021feb82c75c34d858f4ff DependenciesID=d1d040f5d52105844ceac06e8418f450 StaticDependenciesID=b395f17e22b97e232decd98d1446bb37 
-Importing 'GUID: 128e987d567d4e2c824d754223b3f3b0 - Path: Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader' with importer (ShaderImporter)
-Imported 'GUID: 128e987d567d4e2c824d754223b3f3b0' -> (Import Result ID: '76f3a659a19a0cf625d077dd8beaa0dc') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e197bf0ef6881c359f093776a069e9f6 DependenciesID=632a9c1b0cb52f2191a9199e389a3005 StaticDependenciesID=a6bdefdff2bc423c1ea0bb27b11a69f4 
-Importing 'GUID: 14eb328de4b8eb245bb7cea29e4ac00b - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader' with importer (ShaderImporter)
-Imported 'GUID: 14eb328de4b8eb245bb7cea29e4ac00b' -> (Import Result ID: '9d1c034cd60eb20500bd81e9c2a33f72') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=24e814dc0e0557731ff9963a59dc337e DependenciesID=af591f02aad7070493dd98214f469613 StaticDependenciesID=0dc21b5bf94efb15c2ef9e7d861fcd75 
-Importing 'GUID: 85187c2149c549c5b33f0cdb02836b17 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader' with importer (ShaderImporter)
-Imported 'GUID: 85187c2149c549c5b33f0cdb02836b17' -> (Import Result ID: '1a12ba43fe7531631d67a087864947d4') in 0.195 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b926ee88c9f56485fa35fed374e7b79 DependenciesID=afaec5ff4a78f7d0c8b9e7a994c23ac2 StaticDependenciesID=fa4371816394caa72e816ac76871b906 
-Importing 'GUID: b5ab6cb89ffa7004ca59c01dddd06493 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader' with importer (ShaderImporter)
-Imported 'GUID: b5ab6cb89ffa7004ca59c01dddd06493' -> (Import Result ID: '15424c5a5a12f9544f348e3c7b5021c4') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4256d4b398ef916e75c777fbbb041640 DependenciesID=70f9db27bd187285eaf52bbe5561c8e4 StaticDependenciesID=2fde26cb22fc85ccc5f83236b6419736 
-Importing 'GUID: f7ada0af4f174f0694ca6a487b8f543d - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader' with importer (ShaderImporter)
-Imported 'GUID: f7ada0af4f174f0694ca6a487b8f543d' -> (Import Result ID: 'cd364eb9782b4bc0256cb31dfca3bb02') in 0.445 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a961bbf4be07caabcd2847046a94400a DependenciesID=6c60fcef4b828c602ad6fa9769a81fe7 StaticDependenciesID=ede61b4875151285d735658afc2beda0 
-Importing 'GUID: 48bb5f55d8670e349b6e614913f9d910 - Path: Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader' with importer (ShaderImporter)
-Imported 'GUID: 48bb5f55d8670e349b6e614913f9d910' -> (Import Result ID: '53e18e9d40a5267875697e05869c3920') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=237503f7db9b7abc10ec21e6170758a9 DependenciesID=2964a4225bb08a99aaa60dc28c5b899b StaticDependenciesID=70ad083497d642b308f90f2efa474f10 
-Importing 'GUID: 68e6db2ebdc24f95958faec2be5558d6 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF.shader' with importer (ShaderImporter)
-Imported 'GUID: 68e6db2ebdc24f95958faec2be5558d6' -> (Import Result ID: '941f432a88b96f0d53afad78e31adcbc') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f8cfd4e4a874e8c54e8729747e2f34b6 DependenciesID=08b23c727455ef452e3f4011befe8726 StaticDependenciesID=e215a09018cd2c721b4761806dddceb5 
-Importing 'GUID: c8d12adcee749c344b8117cf7c7eb912 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader' with importer (ShaderImporter)
-Imported 'GUID: c8d12adcee749c344b8117cf7c7eb912' -> (Import Result ID: 'adecf61f7079c8ee6515a7c8347c9d2e') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ccb58e7d4a5386aabd38761a30533511 DependenciesID=d95e4a82b25418f777ff38c5ee7c179a StaticDependenciesID=a8ec54940a758547332134bba24516f2 
-Importing 'GUID: 2ae3f84ba70f31a448850bf95ca45125 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader' with importer (ShaderImporter)
-Imported 'GUID: 2ae3f84ba70f31a448850bf95ca45125' -> (Import Result ID: '7248fa58970a11025d08491c31cbb7b8') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f797bbab309d78e7c20de83009c727ca DependenciesID=2547801a83018e0331f774aa6e438aef StaticDependenciesID=4f83f5324df22500632cf99be9dc5bcd 
-Importing 'GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader' with importer (ShaderImporter)
-Imported 'GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1' -> (Import Result ID: '7478fa0ce7ab1fda0d3eeebb0dff0b6e') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e3cc1be0a24451c37af164d1dd1fe58 DependenciesID=8554903b1f0f79bdc6ff7b23dffd1a35 StaticDependenciesID=52f1d86df3477967f7f0acda294b07fc 
-Importing 'GUID: bc1ede39bf3643ee8e493720e4259791 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader' with importer (ShaderImporter)
-Imported 'GUID: bc1ede39bf3643ee8e493720e4259791' -> (Import Result ID: '479f849cf1f4650efafcdd532fc061a5') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e170b98ca7f76161218af28c7bb7e2ed DependenciesID=9c4a0190eef41a9570a4eb76c795034b StaticDependenciesID=b7e7b1c769b03bfc0e25022489e2e07e 
-Importing 'GUID: dd89cf5b9246416f84610a006f916af7 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader' with importer (ShaderImporter)
-Imported 'GUID: dd89cf5b9246416f84610a006f916af7' -> (Import Result ID: '9422b6eb683c38b20183ecbe1d508f69') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f0bf85cd711871e7cd810865d75d69f DependenciesID=d41d6695f2e08e830386a337c4d0e4dd StaticDependenciesID=8a6fb65dd4b0639a26516685b0cd6348 
-Importing 'GUID: 1e3b057af24249748ff873be7fafee47 - Path: Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader' with importer (ShaderImporter)
-Imported 'GUID: 1e3b057af24249748ff873be7fafee47' -> (Import Result ID: '1ea4d4cb5ee38a6dfdbd887881e8a809') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e24c245dbab5776d092015d4be5153ac DependenciesID=36a14573ccad04e6c07465cd6d1f75ad StaticDependenciesID=b204e391030d8532ffc7155a07de0775 
-Importing 'GUID: fe393ace9b354375a9cb14cdbbc28be4 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader' with importer (ShaderImporter)
-Imported 'GUID: fe393ace9b354375a9cb14cdbbc28be4' -> (Import Result ID: '5acb3639415c6731750eefefb5de3e41') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e1bca89916680db85a21e7c9b6f4858 DependenciesID=929125004de7cb73a976717741c8cdf9 StaticDependenciesID=99167ffab2029c66ef3719f7ab4710df 
-Importing 'GUID: 2f52e8cb070aaf94289b130df84e2882 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader' with importer (ShaderImporter)
-Imported 'GUID: 2f52e8cb070aaf94289b130df84e2882' -> (Import Result ID: 'ebad92ca5dc7e347e0a65fbd15dc7486') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=94737448964a3ce8b1d9bdc9807e6184 DependenciesID=e711791811e0a4634c139cd7bf6d7097 StaticDependenciesID=f952afa11168b2eda24140e60a543224 
-Importing 'GUID: cf81c85f95fe47e1a27f6ae460cf182c - Path: Assets/TextMesh Pro/Shaders/TMP_Sprite.shader' with importer (ShaderImporter)
-Imported 'GUID: cf81c85f95fe47e1a27f6ae460cf182c' -> (Import Result ID: 'd1b045d22a21c74b7c8623968e614d19') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3375e2ed83fc1770e59c778527622495 DependenciesID=92349f513a7c11f7dd32433780fa6a1c StaticDependenciesID=0a2b64f4bb1ca0ce9dbb24e73b8ef954 
-Importing 'GUID: e73a58f6e2794ae7b1b7e50b7fb811b0 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat' with importer (NativeFormatImporter)
-Imported 'GUID: e73a58f6e2794ae7b1b7e50b7fb811b0' -> (Import Result ID: '22351b6fe615ff23095778099322d553') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=c428cf535d72a5be5785afed635f9e54 DependenciesID=dcbdaa5568a5a5e02c3699aa51c51fad StaticDependenciesID=b2f246f6eeb574b51ca16791cd3972f5 
-Importing 'GUID: 79459efec17a4d00a321bdcc27bbc385 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat' with importer (NativeFormatImporter)
-Imported 'GUID: 79459efec17a4d00a321bdcc27bbc385' -> (Import Result ID: 'ba50dd45a61d873a1b376c7fa2c4af4f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=2682b122d46e1a6b6bf23e29c4026251 DependenciesID=380f614febc0662e12e88e0f917496d3 StaticDependenciesID=41b6999c542dd9794842c3aefa332423 
-Serialized file "Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta" contains a TrueTypeFontImporter object at version 2, below the supported minimum (4). Open and re-save the file to upgrade.
-Importing 'GUID: e3265ab4bf004d28a9537516768c1c75 - Path: Assets/TextMesh Pro/Fonts/LiberationSans.ttf' with importer (TrueTypeFontImporter)
-Imported 'GUID: e3265ab4bf004d28a9537516768c1c75' -> (Import Result ID: '2899436c3a2655ce5a753723fee7aef5') in 0.346 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=287058275687a0cb6586b2960b964c63 DependenciesID=286f7725f5a108b686e13e1390035ced StaticDependenciesID=9cb9c18831ae635933df6326b5ae3140 
-Importing 'GUID: 124c112a6e8f1a54e8b0870e881b56d8 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
-Imported 'GUID: 124c112a6e8f1a54e8b0870e881b56d8' -> (Import Result ID: '2b967ca919ae983d53da8fbb07e225a4') in 1.709 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a6ca6a6591d3f5bf93c22ec8bdad140 DependenciesID=236bbbe27103748b3305093e09e7c6d6 StaticDependenciesID=50e118db922ba17c8aba2da19648ea4a 
-Importing 'GUID: a3d800b099a06e0478fb790c5e79057a - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
-Imported 'GUID: a3d800b099a06e0478fb790c5e79057a' -> (Import Result ID: 'efa804e18f919d9243f074a51180161b') in 0.487 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96b2e49d30ab9c30d585c9fe08854bf1 DependenciesID=689d68c8519dbb355e30c051079adb2b StaticDependenciesID=a6f5d35aa739bd082c3796f5d89dce92 
-Importing 'GUID: f63d574838ccfb44f84acc05fed0af48 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
-WARNING: Shader Unsupported: 'TextMeshPro/SRP/TMP_SDF-HDRP UNLIT' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-WARNING: Shader Unsupported: 'TextMeshPro/SRP/TMP_SDF-HDRP UNLIT' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-Imported 'GUID: f63d574838ccfb44f84acc05fed0af48' -> (Import Result ID: '51536d7a8c2d65250438f8b8bb232088') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36b999930be867466660cd6a23eedb0a DependenciesID=f6228060b4b8ff6bf04bd31ba1d5fe6d StaticDependenciesID=3b1ecc38706259946933e91804cc5722 
-Importing 'GUID: ca2ed216f98028c4dae6c5224a952b3c - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
-WARNING: Shader Unsupported: 'TextMeshPro/SRP/TMP_SDF-HDRP LIT' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-WARNING: Shader Unsupported: 'TextMeshPro/SRP/TMP_SDF-HDRP LIT' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-Imported 'GUID: ca2ed216f98028c4dae6c5224a952b3c' -> (Import Result ID: 'ed001fb31f4b62d78327b997adbe36b9') in 0.064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0880081b3d652082dd4fe71dcfc8547 DependenciesID=c1970916ce01019fd24455cc4c9cc7fa StaticDependenciesID=d3443be7fea1ab593bdc27b4624b6bc5 
-Importing 'GUID: f952c082cb03451daed3ee968ac6c63e - Path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset' with importer (NativeFormatImporter)
-Imported 'GUID: f952c082cb03451daed3ee968ac6c63e' -> (Import Result ID: 'ac651d7984c68288d0e69f56e30e8f0f') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a0ece0a9c498454841a18af31b0b9a41 DependenciesID=8d596c754299580c48537dd80955af32 StaticDependenciesID=24a632da1a35e992125fdb41a5f62bad 
-Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset' with importer (NativeFormatImporter)
-Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: '594767e065be67de7511a036a7f9e94d') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=15c8c079d336d28f621b2cb41a27d1c5 DependenciesID=2a1087a6e13911eb3b7149f35fd2a528 StaticDependenciesID=b39e9398ebabaead3374994a6a0f6822 
-Importing 'GUID: 3f5b5dff67a942289a9defa416b206f3 - Path: Assets/TextMesh Pro/Resources/TMP Settings.asset' with importer (NativeFormatImporter)
-Imported 'GUID: 3f5b5dff67a942289a9defa416b206f3' -> (Import Result ID: '8ebe0fb86c15ad9d1e3fe8fe34aad3a5') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=603efaa7f5869716d3b798bcf98e4051 DependenciesID=bb34636286dc8c40060ed25abb654566 StaticDependenciesID=44806fb80757889a50693f4eb230ac07 
-Importing 'GUID: 8f586378b4e144a9851e7b34d9b748ee - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset' with importer (NativeFormatImporter)
-Imported 'GUID: 8f586378b4e144a9851e7b34d9b748ee' -> (Import Result ID: '1299350bea1bf08c888bdf4449f30694') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=cbfa3f1a3614d2631609046721426d07 DependenciesID=50ba76ff15b26facb63710723173c22d StaticDependenciesID=1473ac5895a2f6d44b30ac155258162f 
-Importing 'GUID: d82c1b31c7e74239bff1220585707d2b - Path: Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt' with importer (TextScriptImporter)
-Imported 'GUID: d82c1b31c7e74239bff1220585707d2b' -> (Import Result ID: 'ae47c18b96fcb81aa9c2ce84d6069478') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=accbd916521184ba52956bf5a3d569e8 DependenciesID=be87e060d2bf568c99219215b0d15428 StaticDependenciesID=eab78316816044ef656b5d8cdaf1f3fa 
-Importing 'GUID: fade42e8bc714b018fac513c043d323b - Path: Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt' with importer (TextScriptImporter)
-Imported 'GUID: fade42e8bc714b018fac513c043d323b' -> (Import Result ID: 'e70f5531d92f367a097dfb0a0a2f59e0') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c8e4cb8494a571806026f46ac8e51867 DependenciesID=b68b3a300b7b57863a818365947d2d80 StaticDependenciesID=e2cd1f8fe0c327e1314ed548f89a1e0a 
-Importing 'GUID: 6e59c59b81ab47f9b6ec5781fa725d2c - Path: Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt' with importer (TextScriptImporter)
-Imported 'GUID: 6e59c59b81ab47f9b6ec5781fa725d2c' -> (Import Result ID: 'f4cfd38c40ddfe40e1882ffbe2b82743') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a7cf72e10b5334f76bceabe6ce29cc32 DependenciesID=ee3690583f4188d956a910e55c119296 StaticDependenciesID=cc9d7fc8aa195c5d30db41d4d39ad4d3 
-WARNING: Shader Unsupported: 'TextMeshPro/SRP/TMP_SDF-HDRP LIT' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-WARNING: Shader Unsupported: 'TextMeshPro/SRP/TMP_SDF-HDRP UNLIT' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-[Licensing::Client] Successfully resolved entitlement details
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 4.11 ms, found 3 plugins.
-
-Asset Pipeline Refresh (id=d6c6fadcc2422e641a5d320bc932e5c3): Total: 4.278 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=ae9bb4c87c5ecb3449a515104fb5b9e2): Total: 0.502 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
-		Imports: total=43 (actual=43, local cache=0, cache server=0)
-		Asset DB Process Time: managed=4 ms, native=3610 ms
-		Asset DB Callback time: managed=443 ms, native=219 ms
+		Imports: total=2 (actual=2, local cache=0, cache server=0)
+		Asset DB Process Time: managed=6 ms, native=289 ms
+		Asset DB Callback time: managed=186 ms, native=18 ms
 		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
-		Project Asset Count: scripts=1088, non-scripts=2130
-		Asset File Changes: new=43, changed=43, moved=0, deleted=0
+		Project Asset Count: scripts=1088, non-scripts=2132
+		Asset File Changes: new=2, changed=2, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 1.893ms
-	ApplyChangesToAssetFolders: 0.141ms
-	Scan: 74.142ms
-	Collect global state as custom dependencies: 0.739ms
-	OnSourceAssetsModified: 23.412ms
-	CategorizeScriptCompilationAssets: 0.071ms
-	ProcessAssetsWithTransientArtifactChanges: 0.057ms
-	CategorizeAssets: 27.031ms
-	ImportOutOfDateAssets: 3502.874ms (1.672ms without children)
-		ImportManagerImport: 3500.045ms (50.315ms without children)
-			UpdateCategorizedAssets: 1.368ms
-		ReloadNativeAssets: 0.072ms
-		UnloadImportedAssets: 0.261ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.609ms
-		ImportSchedulerStart: 0.208ms
-	PostProcessAllAssets: 626.758ms
-		ShaderAssetModifiedCallback 179.356ms
-		VersionControlSettings.HiddenFilePostprocess 2.679ms
-		XRBuildSystem.XRAssetImported 0.747ms
-		PostprocessAssetsUpdateCachedIcon 0.235ms
-		ComputeShaderImportPostprocess 0.195ms
-		PostProcessCallbackCreateDeferredMaterials 0.105ms
-		RaytracingShaderImportPostprocess 0.078ms
-		AssemblyValidation.PostprocessAllAssets 0.054ms
-		LocalizationDatabase.AssetDatabasePostprocessCallback 0.053ms
-		MonoPostProcessAllAssets: 439.374ms
-			SyncVS.PostprocessSyncProject 375.431ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 39.980ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 9.513ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 2.481ms
-			AssetChangedListener.OnPostprocessAllAssets 1.587ms
-			PostProcessor.OnPostprocessAllAssets 1.449ms
-			MaterialPostprocessor.OnPostprocessAllAssets 0.990ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.984ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.938ms
-			AssetPostprocessor.OnPostprocessAllAssets 0.643ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.423ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 0.327ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.152ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.068ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 0.067ms
-	PostAssetChangesProfiler: 11.864ms
-	GatherAllCurrentPrimaryImportResultRevisions: 0.191ms
-	PersistCurrentRevisions: 0.537ms
-	Untracked: 7.844ms
+	InvokePackagesCallback: 3.101ms
+	ApplyChangesToAssetFolders: 1.061ms
+	Scan: 65.794ms
+	Collect global state as custom dependencies: 1.974ms
+	OnSourceAssetsModified: 2.662ms
+	ProcessAssetsWithTransientArtifactChanges: 0.104ms
+	CategorizeAssets: 79.432ms
+	ImportOutOfDateAssets: 88.195ms (0.287ms without children)
+		ImportManagerImport: 86.037ms (1.770ms without children)
+		ReloadNativeAssets: 0.106ms
+		UnloadImportedAssets: 0.272ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.638ms
+		InitializingProgressBar: 0.204ms
+		ImportSchedulerStart: 0.649ms
+	PostProcessAllAssets: 182.364ms
+		XRBuildSystem.XRAssetImported 5.829ms
+		VersionControlSettings.HiddenFilePostprocess 0.257ms
+		VCAutoAddAssetPostprocess 0.202ms
+		MonoPostProcessAllAssets: 173.124ms
+			AssetPostprocessor.OnPostprocessAllAssets 130.979ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 11.280ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 4.441ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 3.346ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.489ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.871ms
+			SyncVS.PostprocessSyncProject 1.740ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 1.647ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.371ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.184ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 1.116ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.998ms
+			AssetChangedListener.OnPostprocessAllAssets 0.955ms
+			PostProcessor.OnPostprocessAllAssets 0.877ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.861ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.695ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.692ms
+			AssetEvents.OnPostprocessAllAssets 0.652ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.417ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.386ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.380ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.307ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.266ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.209ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 20.033ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.162ms
+	UnloadStreamsBegin: 2.406ms
+	PersistCurrentRevisions: 0.203ms
+	Untracked: 17.020ms
 
-Asset Pipeline Refresh (id=7120d6d92e534f04d8f6c6d47006ba67): Total: 0.027 seconds - Initiated by RefreshV2(ForceSynchronousImport)
-[TMP Essential Resources] have been imported.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
-UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
-UnityEngine.Logger:Log (UnityEngine.LogType,object)
-UnityEngine.Debug:Log (object)
-TMPro.TMP_PackageResourceImporter:ImportCallback (string) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_PackageResourceImporter.cs:160)
-UnityEditor.AssetDatabase:Internal_CallImportPackageCompleted (string)
-
-(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_PackageResourceImporter.cs Line: 160)
-
-Starting new worker id: 2 with log in C:/Repositorios/Breakout/Breakout/Logs/AssetImportWorkerHW2.log
-[Worker0] Imported GUID: e73a58f6e2794ae7b1b7e50b7fb811b0 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '503d3f134953d7af3dded8239b047e5e') in 0.0521717 seconds
-Starting new worker id: 3 with log in C:/Repositorios/Breakout/Breakout/Logs/AssetImportWorkerHW3.log
-[Worker0] Imported GUID: bc1ede39bf3643ee8e493720e4259791 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3a8fe25c68949742f120cae634c8ed99') in 0.0277276 seconds
-[Worker0] Imported GUID: 85187c2149c549c5b33f0cdb02836b17 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9327bdbb66be40dc3e3a4b2c5cd43ea2') in 0.0304182 seconds
-[Worker0] Imported GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b676130418f595da14a02b2bb544028d') in 0.035206 seconds
-[Worker0] Imported GUID: fade42e8bc714b018fac513c043d323b - Path: Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '68432eda90afb482b53c93b29075f019') in 0.025281 seconds
-[Worker0] Imported GUID: e3265ab4bf004d28a9537516768c1c75 - Path: Assets/TextMesh Pro/Fonts/LiberationSans.ttf - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '00cfc4d127ba47d83028b9289ad6fb21') in 0.0421212 seconds
-[Worker0] Imported GUID: b5ab6cb89ffa7004ca59c01dddd06493 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1dd2b78ecff4ad733228d01d997e88b1') in 0.028394 seconds
-[Worker1] Imported GUID: 124c112a6e8f1a54e8b0870e881b56d8 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c774767261632e98816bb16006b5cfc2') in 0.2868342 seconds
-[Worker1] Imported GUID: a02a7d8c237544f1962732b55a9aebf1 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7334c4b189b774c880900cacbf61db7d') in 0.0315699 seconds
-[Worker1] Imported GUID: 48bb5f55d8670e349b6e614913f9d910 - Path: Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9f2c3cdf0ab05310ef8adf2d0c4186e3') in 0.0259117 seconds
-[Worker1] Imported GUID: 4aecb92fff08436c8303b10eab8da368 - Path: Assets/TextMesh Pro/Resources/Style Sheets - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9480c20977c466bfc4f48f0abe4f2fed') in 0.0247652 seconds
-[Worker1] Imported GUID: 2ae3f84ba70f31a448850bf95ca45125 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '764f8a68764ea6aea347a02e0fccfef3') in 0.0248556 seconds
-Asset Pipeline Refresh (id=0e47eff7283015d47b02208d4d039c51): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Worker1] Imported GUID: 96de908384869cd409c75efa351d5edf - Path: Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c6666ea9e88fc6673de5f77b5e40d8a5') in 0.0315357 seconds
-[Worker1] Imported GUID: 731f1baa9d144a9897cb1d341c2092b8 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'eba9612aa4287ce3b3cca9e288e18c92') in 0.016945 seconds
-[Worker1] Imported GUID: f63d574838ccfb44f84acc05fed0af48 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6497c66fd356442177ea326af5cbc105') in 0.0232064 seconds
-[Worker1] Imported GUID: 0178fcb869bafef4690d177d31d17db8 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b2014f45e9e59942180c55f6025de6a8') in 0.023878 seconds
-[Worker1] Imported GUID: ca2ed216f98028c4dae6c5224a952b3c - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e970f423bf0cffe8413383fe03fc7fef') in 0.021433 seconds
-[Worker1] Imported GUID: cf81c85f95fe47e1a27f6ae460cf182c - Path: Assets/TextMesh Pro/Shaders/TMP_Sprite.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7a0ac3238293c07e98e67b70b1d596f7') in 0.0162381 seconds
-[Worker1] Imported GUID: 2f52e8cb070aaf94289b130df84e2882 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'da96fe1dc3d2710566889c50de4ea1c0') in 0.0174593 seconds
-[Worker1] Imported GUID: 1e3b057af24249748ff873be7fafee47 - Path: Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '17202b6182f03117d5dcdfc2ba2a9725') in 0.0178747 seconds
-[Worker1] Imported GUID: 407bc68d299748449bbf7f48ee690f8d - Path: Assets/TextMesh Pro/Shaders/TMPro.cginc - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '910d2b6ec15301748e671aacde8b4cc5') in 0.0171035 seconds
-[Worker1] Imported GUID: dd89cf5b9246416f84610a006f916af7 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '865029d12a5650e177dbf4dd0c359c9a') in 0.0174903 seconds
-[Worker1] Imported GUID: 68e6db2ebdc24f95958faec2be5558d6 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c6f48e6b39978144d909754cedbe4053') in 0.0169199 seconds
-[Worker1] Imported GUID: 243e06394e614e5d99fab26083b707fa - Path: Assets/TextMesh Pro/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9133d19404b5544df1079c5c04361482') in 0.0185825 seconds
-[Worker1] Imported GUID: 3997e2241185407d80309a82f9148466 - Path: Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cbd77866125170504aacd3b9030b4087') in 0.0197092 seconds
-[Worker0] Imported GUID: a3d800b099a06e0478fb790c5e79057a - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c4336253e3cdf5b176e652f285c1e9c7') in 0.408833 seconds
-[Worker1] Imported GUID: c334973cef89a9840b0b0c507e0377ab - Path: Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '232ce9c8f6026ecfef64a94c30f8fef9') in 0.0205328 seconds
-[Worker1] Imported GUID: 6e59c59b81ab47f9b6ec5781fa725d2c - Path: Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a925bada2b3c51eeed6700c4e1db2675') in 0.0142585 seconds
-[Worker1] Imported GUID: c8d12adcee749c344b8117cf7c7eb912 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a7f7c87f5f9cec4975d6abf101ca319b') in 0.0143913 seconds
-[Worker1] Imported GUID: e9f693669af91aa45ad615fc681ed29f - Path: Assets/TextMesh Pro/Shaders - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1c54a7c9d636e4743dd9c6b29e5bea68') in 0.0148315 seconds
-[Worker0] Imported GUID: 8f586378b4e144a9851e7b34d9b748ee - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '650edca3adbe74dbcdf26277d5d01840') in 0.0646864 seconds
-[Worker0] Imported GUID: f952c082cb03451daed3ee968ac6c63e - Path: Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1dc5a2f79b7d0bf4065f1338d59c8067') in 0.0151871 seconds
-[Worker0] Imported GUID: f7ada0af4f174f0694ca6a487b8f543d - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd07d0f1d8393e87c89ddd3df6009932b') in 0.0186853 seconds
-[Worker0] Imported GUID: f54d1bd14bd3ca042bd867b519fee8cc - Path: Assets/TextMesh Pro - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd47f2cc4d7b45bc1bc9d3645a97fdd78') in 0.0144264 seconds
-[Worker1] Imported GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '55b26842562b8155b3441834ac06e080') in 0.0559577 seconds
-[Worker1] Imported GUID: d930090c0cd643c7b55f19a38538c162 - Path: Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2dd92019293f60c513cbffb57f5307aa') in 0.0162545 seconds
-[Worker0] Imported GUID: 79459efec17a4d00a321bdcc27bbc385 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c095b23876ecf0c8417701d604d47491') in 0.0338563 seconds
-[Worker1] Imported GUID: d82c1b31c7e74239bff1220585707d2b - Path: Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '131b103d04cfaa4ce112af53b3bed462') in 0.0164775 seconds
-[Worker1] Imported GUID: 6ab70aee4d56447429c680537fbf93ed - Path: Assets/TextMesh Pro/Fonts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'beea4636de8239e1575fc12d2bded831') in 0.0125129 seconds
-[Worker0] Imported GUID: fe393ace9b354375a9cb14cdbbc28be4 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'de60620e812cefed3e799bbc85c617d1') in 0.0144208 seconds
-[Worker1] Imported GUID: 14eb328de4b8eb245bb7cea29e4ac00b - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '78d1e5a89e1d5fd87dc7727d3e063c8f') in 0.0165166 seconds
-[Worker1] Imported GUID: 128e987d567d4e2c824d754223b3f3b0 - Path: Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6d454eaa04fdc490242a45f9e219ae70') in 0.0152942 seconds
-[Worker0] Imported GUID: 3f5b5dff67a942289a9defa416b206f3 - Path: Assets/TextMesh Pro/Resources/TMP Settings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e282bf66e49eec3e0ff533f7d308724f') in 0.0450068 seconds
-Worker ready: AssetImportWorkerHW3 3
-Worker ready: AssetImportWorkerHW2 2
-Asset Pipeline Refresh (id=f8ed7520b43961d4b8e2f5e6e3524f11): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=c965455119635db49aee0f173bc7e698): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=34e05e95b24445e4aac9ecdeaf2a67ed): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Entering Playmode with Reload Domain disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            2.783 ms
-	Integration:            37.021 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.022 ms
-	Total Operation Time:   39.828 ms
-Unloading 20 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            1.572 ms
-	Integration:            24.998 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.054 ms
-	Total Operation Time:   26.625 ms
-Unloading 248 unused Assets / (2.8 MB). Loaded Objects now: 7230.
-Memory consumption went from 0.65 GB to 0.65 GB.
-Total: 38.876700 ms (FindLiveObjects: 0.783400 ms CreateObjectMapping: 0.104000 ms MarkObjects: 36.474600 ms  DeleteObjects: 1.313200 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=563c9fac17637bb429ae28a59112e626): Total: 0.020 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=d12da4a0c1b4fc84a94e39247dd993c1): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=05378365d8ce4924593f2ddef72754ef): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=341956a9d2e085042ac3942351f335de): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=c8f4ad52eddb3a74a8b037eadc96bab2): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=1570193446db0554babe4c03063e266e): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Starting new worker id: 1 with log in C:/Repositorios/Breakout/Breakout/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f3b25d1d9dd528fb40389b32161bd375') in 0.1529562 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'de98854f868cb0f21c5bd9b93d3b5934') in 0.130234 seconds
+[Worker0] Imported GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0cbd34ee374490cfc6fecd94dcc799c0') in 0.0333759 seconds
+Asset Pipeline Refresh (id=26691a4f48c30dc448b33936b5e898bf): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Worker ready: AssetImportWorkerHW1 1
+[Worker0] Imported GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png - Importer: PreviewImporter -> (ImportResultId: 'ca998156b860785395726780ec45a355') in 0.0713995 seconds
+[Worker1] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '36f5b43dec6bb229596203a5e4bfb592') in 0.0888867 seconds
+Importing 'GUID: c02ad9eeaaba8584f9a9de4a8280927f - Path: Assets/Texture/Materials' with importer (DefaultImporter)
+Imported 'GUID: c02ad9eeaaba8584f9a9de4a8280927f' -> (Import Result ID: '33564e2c05194782cea45adf21568f40') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=17e34a13cd28a010cecaa1c1edc99009 DependenciesID=5039480fae77b361ac57dd55b62c8663 StaticDependenciesID=cd1958366fab79a54a79e7b88fdee9e0 
+Refreshing native plugins compatible for Editor in 2.63 ms, found 3 plugins.
+Asset Pipeline Refresh (id=144cf46241305a041b57d5c54feecd75): Total: 0.075 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b5ed855074644ec4899844a448db283c - Path: Assets/Texture/Materials/Piedra.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b5ed855074644ec4899844a448db283c' -> (Import Result ID: '16f08395e32031c228f35356b736f185') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=a53f5a91cdf89d55fa7e0e00772a5981 DependenciesID=e3c13f6344824ced4775b006f803186e StaticDependenciesID=447f290606ef4ff50b714e48b2a9482b 
+Refreshing native plugins compatible for Editor in 2.76 ms, found 3 plugins.
+Asset Pipeline Refresh (id=7a7ac2e0cdad7d6438468d9942fb7601): Total: 0.056 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
 Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
-Refreshing native plugins compatible for Editor in 2.19 ms, found 3 plugins.
-Asset Pipeline Refresh (id=e97f062c55c305848a57ca5808d810f8): Total: 0.028 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: b5ed855074644ec4899844a448db283c - Path: Assets/Texture/Materials/Piedra.mat' with importer (NativeFormatImporter)
+Imported 'GUID: b5ed855074644ec4899844a448db283c' -> (Import Result ID: 'ae76774ee7873d96a9780e1ed3ba027c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a53f5a91cdf89d55fa7e0e00772a5981 DependenciesID=d7b064166b37cce6e2f4a56fb5f9e8ae StaticDependenciesID=6afa722d9014a892a44bc1c038f6a5cd 
+Refreshing native plugins compatible for Editor in 2.46 ms, found 3 plugins.
+Asset Pipeline Refresh (id=08383ea7f26fb2b4692f9ad9bb11d937): Total: 0.049 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: c02ad9eeaaba8584f9a9de4a8280927f - Path: Assets/Texture/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8713dd3ce1917b36c282834cced11831') in 0.0147838 seconds
+[Worker1] Imported GUID: b5ed855074644ec4899844a448db283c - Path: Assets/Texture/Materials/Piedra.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ea07aebc53d7ae9cd49b411e4f05b9e5') in 0.1157133 seconds
+Request Asset Garbage Collect because used heap size increased from 397.6 MB to 0.64 GB, exceeding the threshold of 256.0 MB.
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 132 unused Assets / (16.9 MB). Loaded Objects now: 7537.
+Memory consumption went from 0.63 GB to 0.62 GB.
+Total: 21.560600 ms (FindLiveObjects: 0.590900 ms CreateObjectMapping: 0.210700 ms MarkObjects: 16.125900 ms  DeleteObjects: 4.464200 ms)
+
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '730530fb77bff61c06536d4a7397ff1b') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad45850e656c400a1b0a68f1034597e3 DependenciesID=58f10548c7e40a9d540a262164480649 StaticDependenciesID=a6424ac63ed7160d24f34e2f9ee7b954 
+Refreshing native plugins compatible for Editor in 2.18 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0839cb140fb93b543bc903bd77c08e63): Total: 0.098 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker1] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '57184c1e3d9a67a787f3dfaec4f987c6') in 0.0538163 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e07ed93f3ec0debcfdfab690b0376c16') in 0.0426093 seconds
+Importing 'GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png' with importer (TextureImporter)
+Imported 'GUID: 2a3aa43a477e2b04b9a91251b4750e0d' -> (Import Result ID: 'cf7667d0181bb1f7177fb40c2a79a22d') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf4113719bfc17ce13fb25da2eba5d95 DependenciesID=2eb333cfd8861c0bbc48ee7dae4316b4 StaticDependenciesID=26e22a04386064aba661f9a4bcc41d43 
+Refreshing native plugins compatible for Editor in 2.43 ms, found 3 plugins.
+Asset Pipeline Refresh (id=bfffff0678809e349a5a8c59ed84a455): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png - Importer: PreviewImporter -> (ImportResultId: '62d379479d8c107d0ff3f1bb5fb40cc4') in 0.0491692 seconds
+[Worker0] Imported GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7b09cad73cb1c6f888b2a8ef4651d797') in 0.034819 seconds
+Importing 'GUID: d812f888bb11cbf49be3ae611cf32ee5 - Path: Assets/Materials/Piedra.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d812f888bb11cbf49be3ae611cf32ee5' -> (Import Result ID: '756a075f873064e996b0659311f1859d') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=e72f455349068f683ccf6785e0b816b0 DependenciesID=9baf2697de3cf36331ff1305509871d8 StaticDependenciesID=f3ad04bb6bbe8d49fc52431c9de70127 
+Refreshing native plugins compatible for Editor in 2.29 ms, found 3 plugins.
+Asset Pipeline Refresh (id=742c1e0fcb78feb49888f51049b704ee): Total: 0.049 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: d812f888bb11cbf49be3ae611cf32ee5 - Path: Assets/Materials/Piedra.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f206422b934909f37ab4c4bd3246cf49') in 0.0365267 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '5444aa26c8edf2e6cd506d064200e7b1') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1a398262992d4f445babb4fae986136 DependenciesID=7816710d3ceade3bc2fd8f8f556bba4a StaticDependenciesID=f4ff2cdb41978000599e3a3a750ee6c5 
+Refreshing native plugins compatible for Editor in 2.63 ms, found 3 plugins.
+Asset Pipeline Refresh (id=fd6432106efa92e4e891fe392ca3a5f4): Total: 0.077 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '60c6ba4a6f9492d679b9bf49d59fbb6a') in 0.023147 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ef34b42011e3d2bd0ce99ffca2662ed5') in 0.0208453 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '5a623534293e2d4cef9a7e58d94617d7') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=323e1c1704140f963120f4acdb72a903 DependenciesID=c5970baee49d51a7fa86638cfd3cd84e StaticDependenciesID=a78ea01ffba4ddec33d07dd8a2306be2 
+Refreshing native plugins compatible for Editor in 2.39 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a79f283eac439514381fba3ac85f7b65): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '264b0fbac02711df6203b8dce330264c') in 0.0314994 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a7b62683b84daec2cf1d567fb566ade2') in 0.023317 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: 'cbfd40c735477aef4ca2b572a43c506a') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=937e78500893afb8438ee3ea7ad9431a DependenciesID=ccbb730910def9f303f1553c45c456cc StaticDependenciesID=c4fea335119b76515b33acb2d2c36531 
+Refreshing native plugins compatible for Editor in 2.47 ms, found 3 plugins.
+Asset Pipeline Refresh (id=47d7a8407900d9d47b390e60733db2b6): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '91134e527b1849b071603097f5614bda') in 0.0224233 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '53a028f82420c593fdf1c014f124dcdd') in 0.0207044 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: 'e938739baac760ed0baca5238d911ce5') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ac2edceefdbbefd16a22e03ee48eafa DependenciesID=bd8f67fd570059fb2df200d49d7b7fda StaticDependenciesID=3c5a694dc0a48140191bd3561c71fe81 
+Refreshing native plugins compatible for Editor in 2.21 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f83e8e6c3b17da343abd0c11c6be8b03): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '6b180a5995ba70e028bc4ac90a189ddb') in 0.0261428 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5ef5ace1486f3a66b32949c917fef7f6') in 0.0224432 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '728caa6fc86933afde98630bce091bcf') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98e23da32d92213a572d019072614b8d DependenciesID=338370b68c9488223e0e10665c1ce38b StaticDependenciesID=70a2086c2c90f09aaa3f28eb32c25b3b 
+Refreshing native plugins compatible for Editor in 2.46 ms, found 3 plugins.
+Asset Pipeline Refresh (id=2ffb5e4f3d58bf14eb12a152ed1b34bf): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '077e24a4d36fd1ca50a63eacac8eaca3') in 0.0255391 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f9650875f588f30767cd80c491be5052') in 0.0223843 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '19e7810d70695f64848a2b3ec98408ae') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb4db2cfc5cc18b409a7673f40b84991 DependenciesID=a5aa8963f6c8605ee1b69b208d901107 StaticDependenciesID=39304c18a5932cbd7bd1f3cff8abdb62 
+Refreshing native plugins compatible for Editor in 2.38 ms, found 3 plugins.
+Asset Pipeline Refresh (id=e9771e2731060b742b234434cea880e9): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: 'e1670bb6fc0c092fb63108ec5df5640f') in 0.0302801 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '37d477f0abf0432ac91176b1d96cc699') in 0.0524111 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '1648fbd5ce1eec7c2e2d2ebdf1263204') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25f7e12131699a5ce29f7f9fab5bca0a DependenciesID=0685769edb118eb7f4d083750e1556ac StaticDependenciesID=e6c4df317f1249f03add37431b894d73 
+Refreshing native plugins compatible for Editor in 2.38 ms, found 3 plugins.
+Asset Pipeline Refresh (id=12b1a21539830944a8078886a9984f0a): Total: 0.071 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '57071a2708cfb1ab06c4854fa95b35ad') in 0.0312147 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e4bc4cfd7ccc5adf81c3012100bccaf8') in 0.0237775 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '932ba902f4062cca0b61da8fe61b007d') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c932823ec6c55d20c68f6ff0a0a7c18 DependenciesID=2abd605b3f222f88b917280ba3b0d975 StaticDependenciesID=839680c6d6fc41fc0ce76279a47e6889 
+Refreshing native plugins compatible for Editor in 2.93 ms, found 3 plugins.
+Asset Pipeline Refresh (id=3226861d1f2b6af418b6ba723c13ea4d): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '04b1626fe1f9114306db6179f8fa6065') in 0.02476 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8c31a2a779882f4f3250938c4402b02f') in 0.0217439 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: 'f034c167df26c072f6d26aa262e64797') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25635436db452b3180b3af14f300a8ec DependenciesID=3322b6a031aa3679a17fdb672e2559ae StaticDependenciesID=96fbd243048bbbe8b7ab5f78218b8254 
+Refreshing native plugins compatible for Editor in 2.49 ms, found 3 plugins.
+Asset Pipeline Refresh (id=b68681eca7703a04baf1bb6b0cc936be): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: '9726476ab89192c6da9c6f9d0b18dfee') in 0.0379932 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '771fb65c83fe04057b95ff558676c970') in 0.0224091 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: '29c8718383714fa0f870422819842c0c') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4742c0b315a6ad43892604b682d1652 DependenciesID=6770b0dc82eb20a5ce8a258f2e22c901 StaticDependenciesID=d3652cb3f00fd3ddb4ccb44573127d2d 
+Refreshing native plugins compatible for Editor in 2.38 ms, found 3 plugins.
+Asset Pipeline Refresh (id=516a1d7b5b4fd1b4f83f5c5444f7f89f): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: PreviewImporter -> (ImportResultId: 'abc5d8a130a757648829cb8d7880ae8a') in 0.0267031 seconds
+[Worker0] Imported GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e8ddd9c4d98501af255614d0a1c25b57') in 0.0283067 seconds
+Importing 'GUID: f157e25bbea888149a6a8831e8b670af - Path: Assets/Texture/Piedra.png' with importer (TextureImporter)
+Imported 'GUID: f157e25bbea888149a6a8831e8b670af' -> (Import Result ID: 'f034c167df26c072f6d26aa262e64797') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25635436db452b3180b3af14f300a8ec DependenciesID=3322b6a031aa3679a17fdb672e2559ae StaticDependenciesID=96fbd243048bbbe8b7ab5f78218b8254 
+Refreshing native plugins compatible for Editor in 3.22 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f8a2e8b8d104bf448b800b770a5a6754): Total: 0.062 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab - Importer: PreviewImporter -> (ImportResultId: '3440137b394a867c298fe191e16c8715') in 0.4775311 seconds
+[Worker1] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: 'caddd7d2c83d8cf4dd089132b3d7b9ef') in 0.478562 seconds
+[Worker0] Imported GUID: 5edc7bd9b2b441444a3a8b110e426be8 - Path: Assets/Prefabs/Bloque_Piedra.prefab - Importer: PreviewImporter -> (ImportResultId: 'de2bdee4d8c052bf0f714b16d43fd22b') in 2.4405786 seconds
+[Worker0] Imported GUID: d812f888bb11cbf49be3ae611cf32ee5 - Path: Assets/Materials/Piedra.mat - Importer: PreviewImporter -> (ImportResultId: '5a79dd42fba027e64ab196ea9c743ce0') in 0.0565598 seconds
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=bacd55a8d8700aa4382f93f06fea0aa6): Total: 0.018 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png' with importer (TextureImporter)
+Imported 'GUID: 2a3aa43a477e2b04b9a91251b4750e0d' -> (Import Result ID: '9ef1a583a55112bf59ccdb492e8225a2') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6540467a94904c3d0e5faf197e4d1c85 DependenciesID=f58851de9221c62c72f9a12f0ca995e8 StaticDependenciesID=95fe0df15f043af3f617b103ac687edd 
+Refreshing native plugins compatible for Editor in 3.50 ms, found 3 plugins.
+Asset Pipeline Refresh (id=92e48d99d771bf54a839b8ff58a5fd85): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker1] Imported GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png - Importer: PreviewImporter -> (ImportResultId: 'c5ba7ee0be636fc149347e940eef2769') in 0.0307933 seconds
+[Worker0] Imported GUID: 2a3aa43a477e2b04b9a91251b4750e0d - Path: Assets/Texture/Mystery.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd80b4c1a78fdbfc89844fdf657c4fbb8') in 0.0673284 seconds
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab' with importer (PrefabImporter)
+Imported 'GUID: 6453020d8c120a24da1a253e7c7af998' -> (Import Result ID: '75653f4d0bbe5991c353cd02359594cd') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a50368f842056d7a7a0222a2c3f6c578 DependenciesID=056534589e35edd07339b050fef69e41 StaticDependenciesID=45482a84eb9ca79d636232eb11323d77 
+Refreshing native plugins compatible for Editor in 2.51 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a14e53eeccf8e4345ac0c65b635ebac0): Total: 0.062 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: 'f58c4b287011c9ced9a148045de10385') in 0.0385579 seconds
+[Worker0] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2204f5b7649f7680bbd8f1e39953bd46') in 0.0659267 seconds
+Importing 'GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab' with importer (PrefabImporter)
+Imported 'GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6' -> (Import Result ID: '7198e0347b839e4aef35d64f4bd19494') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54a1f950bab9c7ba33958b5f141ec812 DependenciesID=42ddc21695aa759526718d684c325e8e StaticDependenciesID=41e1b8c41370b8553e24414950cb7d5a 
+Refreshing native plugins compatible for Editor in 2.34 ms, found 3 plugins.
+Asset Pipeline Refresh (id=7a6da126e4689c7439e5760279808b0e): Total: 0.054 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab - Importer: PreviewImporter -> (ImportResultId: 'feca064163194e800e79d1621b77e07b') in 0.0305768 seconds
+[Worker1] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: '0b095a6c9c7040865bb25b43b26219de') in 0.0420904 seconds
+[Worker0] Imported GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'de579e020dac736437b7618693b8072f') in 0.0237361 seconds
+Importing 'GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab' with importer (PrefabImporter)
+Imported 'GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6' -> (Import Result ID: 'e5d789a1cee792614f9fb310b551a5e7') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bed4ce5e826c35dc1a4103761e44d83d DependenciesID=c8304c353826e10bf13866e5ca026bba StaticDependenciesID=0c36a901ddfc857e48bd19d23cc625a4 
+Refreshing native plugins compatible for Editor in 2.87 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a3c311455099c5749abfb60f86669fe3): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab - Importer: PreviewImporter -> (ImportResultId: '678cbea61b74dc860ab5c6abfbd1f3f8') in 0.0333498 seconds
+[Worker1] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: '2e93e347a9add1f4ab1272b5893743ab') in 0.0336918 seconds
+[Worker0] Imported GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '39621e16359a3d5d3699c7f14e50ce48') in 0.0220982 seconds
+Importing 'GUID: 5edc7bd9b2b441444a3a8b110e426be8 - Path: Assets/Prefabs/Bloque_Piedra.prefab' with importer (PrefabImporter)
+Imported 'GUID: 5edc7bd9b2b441444a3a8b110e426be8' -> (Import Result ID: 'da9e52c52ce01d98dce363098ac181da') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9748efc936a6b137aae7e18acbe8496f DependenciesID=0ed7fca67945c57dfc51e6b276037dd5 StaticDependenciesID=5268a4242bb3318c834982061e70fc2f 
+Importing 'GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab' with importer (PrefabImporter)
+Imported 'GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6' -> (Import Result ID: 'ff373e760d50170ad8aecfbbd8aca7f0') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bed4ce5e826c35dc1a4103761e44d83d DependenciesID=3e1df6f41c4eeb2745a52e02307be454 StaticDependenciesID=0c36a901ddfc857e48bd19d23cc625a4 
+Refreshing native plugins compatible for Editor in 2.80 ms, found 3 plugins.
+Asset Pipeline Refresh (id=0df65ac14baa37e418571941de58dc62): Total: 0.058 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 235b3ff8d3dbbad429c21bb1ec00e2f6 - Path: Assets/Prefabs/Bloque_Madera.prefab - Importer: PreviewImporter -> (ImportResultId: '0a885df9d3d85022222014f463d4ee94') in 0.034582 seconds
+[Worker1] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: '602dad8e14dabe955df2dcb4f82bcdf2') in 0.035498 seconds
+[Worker0] Imported GUID: 5edc7bd9b2b441444a3a8b110e426be8 - Path: Assets/Prefabs/Bloque_Piedra.prefab - Importer: PreviewImporter -> (ImportResultId: '242871fb24ca3b536e665933dd96cf0d') in 0.0301857 seconds
+[Worker0] Imported GUID: 5edc7bd9b2b441444a3a8b110e426be8 - Path: Assets/Prefabs/Bloque_Piedra.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '095f8877e717c24d0d29df05b4e91351') in 0.0259769 seconds
+Importing 'GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb' -> (Import Result ID: '79c025e44c241f81d8b65511c1d8aac7') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=7fcffdf64071f42ef6f27d8c52d59cc9 DependenciesID=80253188fd1599dcff47d18c842ce8a5 StaticDependenciesID=00ba1bbb4bfa6fae2af2210626bff7e0 
+Refreshing native plugins compatible for Editor in 2.40 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a932b1bfd1a975a45ba5ab21e4cc0a08): Total: 0.054 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'cc89b85015e6325967e46a9658f650a1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=fb12c8cc549b18d0eae8c0514f1c9fd0 StaticDependenciesID=4b63179a7a1e86aee06d241d82bf71f9 
-Refreshing native plugins compatible for Editor in 2.74 ms, found 3 plugins.
-Asset Pipeline Refresh (id=bba1de96317149b419bc531268ad181b): Total: 0.048 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-MonoPathRemapper: Attempts to remap: 33642; Successful remaps: 18374
-Curl error 23: Failure writing output to destination, passed 13 returned 0
-Serialized file version minimum: 22, current 23
-[LAYOUT] About to save layout C:\Repositorios\Breakout\Breakout\UserSettings\Layouts\default-6000.dwlt
-[LAYOUT] About to save layout C:/Users/santi/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
-Input System module state changed to: ShutdownInProgress.
-Input Polling Thread exited.
-Input System module state changed to: Shutdown.
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-[Physics::Module] Cleanup current backend.
-[Physics::Module] Id: 0xf2b8ea05
-[Licensing::IpcConnector] LicenseClient-santi-notifications channel disconnected successfully.
-[Licensing::IpcConnector] LicenseClient-santi channel disconnected successfully.
-Lingering sessions upon destruction of worker manager
-Unity Data Store service was successfully shut down
-UDS shutting down local client system
-Shut down UDS service system complete
-AcceleratorClientConnectionCallback - disconnected - :0
-Cleanup mono
-CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000007448, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000007448, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 3616
-VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
-Checking for leaked weakptr:
-  Found no leaked weakptrs.
-[Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796862765623,"processId":25444,"allocatedMemory":18184058,"memoryLabels":[{"Default":230318},{"Permanent":15516},{"NewDelete":76449},{"Thread":4209784},{"Manager":821664},{"VertexData":8},{"Geometry":824},{"Shader":879911},{"Material":2112},{"TextureCache":3344},{"GfxDevice":109120},{"GfxThread":13824},{"Animation":952},{"Font":350245},{"FreeType":6868},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":451944},{"Input":45280},{"JobScheduler":256},{"TextLib":35120},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1402312},{"BaseObject":43616},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":43033},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":362428},{"StaticString":3808},{"Utility":2675005},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":21612},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7152},{"WebRequest":4515},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":936},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":803065},{"EditorUtility":452892},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4527199},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36965},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'd3abaa348a2c10e9aea7950865cdaa5d') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=f1e22598d746bfd09e9618ff10cca37a StaticDependenciesID=5a45c6d869ec77351f847c36d2db07a0 
+Refreshing native plugins compatible for Editor in 2.86 ms, found 3 plugins.
+Asset Pipeline Refresh (id=2e5d5dad7fbb70e4caba8534c4b6f27d): Total: 0.055 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: 'd8e0a2fd589066355822a4f6d63d8aa1') in 0.0339393 seconds
+[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '770c13af45a2028c457aa2264fb6d00a') in 0.0176706 seconds
+[Worker1] Imported GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '62b5bfb2c4fc184f8d3a84a70b990043') in 0.0199624 seconds
+Importing 'GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab' with importer (PrefabImporter)
+Imported 'GUID: 6453020d8c120a24da1a253e7c7af998' -> (Import Result ID: '20153fbe7e519cfa644c23d4b5b58da6') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cae9e6613adc0be6a22c20791020d477 DependenciesID=6d2143ca8dcf6262e430bc078c7f2cd3 StaticDependenciesID=9628f9d9d96f756ba5b9326f2de1f9ae 
+Refreshing native plugins compatible for Editor in 2.55 ms, found 3 plugins.
+Asset Pipeline Refresh (id=e1fa4b4672f66674d9197a5842899640): Total: 0.088 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: 'a0197e885d8292e44003aca5790748b5') in 0.0240404 seconds
+Refreshing native plugins compatible for Editor in 2.82 ms, found 3 plugins.
+Asset Pipeline Refresh (id=2884ce411cfef284e86ead754dfac477): Total: 0.097 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=64d52fc6ec73677419111c6dc7c49f53): Total: 0.012 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat - Importer: PreviewImporter -> (ImportResultId: '233fb6d834161a83144ee4512b6ac7cc') in 0.0320146 seconds
+Importing 'GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb' -> (Import Result ID: '11b14b0300698b6e343836791d0da8c0') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=7fcffdf64071f42ef6f27d8c52d59cc9 DependenciesID=a2282e7abbd6a1004d76714293f8c60d StaticDependenciesID=64c51853ba051fc83b3d44d2896542cd 
+Refreshing native plugins compatible for Editor in 2.27 ms, found 3 plugins.
+Asset Pipeline Refresh (id=a855e449812c64b448f14242e3a088e1): Total: 0.042 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker1] Imported GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat - Importer: PreviewImporter -> (ImportResultId: '4e6e72d6797af88935d0dba40c99c34e') in 0.0522174 seconds
+[Worker0] Imported GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bed3ab096b85e8f3db76530c252c8edb') in 0.0201759 seconds
+[Worker0] Imported GUID: 6453020d8c120a24da1a253e7c7af998 - Path: Assets/Prefabs/Bloque_Mystery.prefab - Importer: PreviewImporter -> (ImportResultId: 'a9859e6ffa6705600290a4f2d126861b') in 0.0383635 seconds
+Importing 'GUID: d812f888bb11cbf49be3ae611cf32ee5 - Path: Assets/Materials/Piedra.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d812f888bb11cbf49be3ae611cf32ee5' -> (Import Result ID: '756a075f873064e996b0659311f1859d') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=e72f455349068f683ccf6785e0b816b0 DependenciesID=9baf2697de3cf36331ff1305509871d8 StaticDependenciesID=f3ad04bb6bbe8d49fc52431c9de70127 
+Refreshing native plugins compatible for Editor in 2.89 ms, found 3 plugins.
+Asset Pipeline Refresh (id=9ce525b3ece778945bc995bbc74bd0e2): Total: 0.027 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d812f888bb11cbf49be3ae611cf32ee5 - Path: Assets/Materials/Piedra.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d812f888bb11cbf49be3ae611cf32ee5' -> (Import Result ID: '756a075f873064e996b0659311f1859d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e72f455349068f683ccf6785e0b816b0 DependenciesID=9baf2697de3cf36331ff1305509871d8 StaticDependenciesID=f3ad04bb6bbe8d49fc52431c9de70127 
+Refreshing native plugins compatible for Editor in 2.52 ms, found 3 plugins.
+Asset Pipeline Refresh (id=9083ef95afca1864f95cf93bf8d9f4b0): Total: 0.025 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: d812f888bb11cbf49be3ae611cf32ee5 - Path: Assets/Materials/Piedra.mat' with importer (NativeFormatImporter)
+Imported 'GUID: d812f888bb11cbf49be3ae611cf32ee5' -> (Import Result ID: '756a075f873064e996b0659311f1859d') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=e72f455349068f683ccf6785e0b816b0 DependenciesID=9baf2697de3cf36331ff1305509871d8 StaticDependenciesID=f3ad04bb6bbe8d49fc52431c9de70127 
+Importing 'GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb' -> (Import Result ID: '8e992bbb2a6502fcdb88bc1e6e0bf456') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7fcffdf64071f42ef6f27d8c52d59cc9 DependenciesID=9acc000db31bcc1f71dbe361b9004a7d StaticDependenciesID=29779d9a1dcecc89394ef0bb4d310763 
+Refreshing native plugins compatible for Editor in 2.57 ms, found 3 plugins.
+Asset Pipeline Refresh (id=ec5933d8695fc9a40b93a053eb0de01f): Total: 0.044 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6cc12478d8825d5b862f37f75d33b8bd') in 0.0199501 seconds
+Asset Pipeline Refresh (id=2575e32740c4616469788bb3ad61866c): Total: 0.013 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=4f82490887bcd194f97cac604e46f8a0): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 71dabf645b461c940bc3ab22b57ff35d - Path: Assets/Texture/Madera.png' with importer (TextureImporter)
+Imported 'GUID: 71dabf645b461c940bc3ab22b57ff35d' -> (Import Result ID: 'ce8626bd609429eb71722c578fed505f') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b4f6973ebf1f08c5ee94d4209783f6f DependenciesID=7d41f3e19d23b054a76302f2baf1bd7a StaticDependenciesID=34f366a11885ce25c2d6fab267d7560d 
+Refreshing native plugins compatible for Editor in 2.90 ms, found 3 plugins.
+Asset Pipeline Refresh (id=e60d1845f6d151043bb104ac7776a8b6): Total: 0.070 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker0] Imported GUID: 71dabf645b461c940bc3ab22b57ff35d - Path: Assets/Texture/Madera.png - Importer: PreviewImporter -> (ImportResultId: '70dd7143060b127c304d8069cc63b906') in 0.0221452 seconds
+[Worker0] Imported GUID: 71dabf645b461c940bc3ab22b57ff35d - Path: Assets/Texture/Madera.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ac27a6a2c2e2a08aafaef9c2eab0ad87') in 0.0206913 seconds
+Importing 'GUID: 71dabf645b461c940bc3ab22b57ff35d - Path: Assets/Texture/Madera.png' with importer (TextureImporter)
+Imported 'GUID: 71dabf645b461c940bc3ab22b57ff35d' -> (Import Result ID: '9b17997e92405f61a6317a0faab62cc1') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99f3a98d17b45615f263f115a1c16d0b DependenciesID=a3a41409ef637478d1e350e568562425 StaticDependenciesID=037c9a0f5c1065e5f3857688c91fb2d5 
+Refreshing native plugins compatible for Editor in 2.42 ms, found 3 plugins.
+Asset Pipeline Refresh (id=f9493e1865f3c9349989ce007443e33a): Total: 0.081 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 71dabf645b461c940bc3ab22b57ff35d - Path: Assets/Texture/Madera.png - Importer: PreviewImporter -> (ImportResultId: '116004fccb83e4a9b66d581959f3c576') in 0.0286235 seconds
+[Worker0] Imported GUID: 71dabf645b461c940bc3ab22b57ff35d - Path: Assets/Texture/Madera.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'da5286e881ad49a3b24dd2c9baabc831') in 0.0230501 seconds
+[Worker0] Imported GUID: 9fc34bce785bdcb4bbf3cfdbc31612bb - Path: Assets/Materials/Mystery.mat - Importer: PreviewImporter -> (ImportResultId: '8bbdb1165fda25e37dc40f6ad775d296') in 0.0536466 seconds
+Importing 'GUID: e9b352c0dcf24a345bca9795be4dc6b9 - Path: Assets/Materials/Madera.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e9b352c0dcf24a345bca9795be4dc6b9' -> (Import Result ID: '1d52af7983e1398db09f05d366f6ffd1') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=cf464a97b8b4f57cb883c5a4ce854ab2 DependenciesID=38eaeec7f7fa530b4aced1a6c49eef33 StaticDependenciesID=c1aa96018dae15c92e8dab945595c797 
+Refreshing native plugins compatible for Editor in 2.84 ms, found 3 plugins.
+Asset Pipeline Refresh (id=2bbaf4a893617c8488af37694a5f4fb2): Total: 0.052 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: e9b352c0dcf24a345bca9795be4dc6b9 - Path: Assets/Materials/Madera.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a1a3d8f29dfe3c26190cbd208a6f3a10') in 0.0445162 seconds
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'c1f14c7bf74814d469edbd9b23916c50') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=f748ebb51d505428b119b71c161b0d60 StaticDependenciesID=35a117dda17dbeb1bf39fd459a2d01fb 
+Refreshing native plugins compatible for Editor in 2.09 ms, found 3 plugins.
+Asset Pipeline Refresh (id=b1b71b439eedf4643bab12d278d587c0): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '47b193629eda85962900a7e506440e20') in 0.0199031 seconds

@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 90808038979347788, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.16
+      value: 2.38
       objectReference: {fileID: 0}
     - target: {fileID: 90808038979347788, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.25
+      value: 1.6
       objectReference: {fileID: 0}
     - target: {fileID: 90808038979347788, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -5.7
+      value: 0.21000004
       objectReference: {fileID: 0}
     - target: {fileID: 90808038979347788, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
       propertyPath: m_LocalRotation.w
@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 9fc34bce785bdcb4bbf3cfdbc31612bb, type: 2}
+    - target: {fileID: 6746701609325669701, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
+      propertyPath: m_IsKinematic
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7943868885490695513, guid: 40e220d3a5a577b4baf353948b66d8c9, type: 3}
       propertyPath: m_Name
       value: Bloque_Mystery
