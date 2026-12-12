@@ -3,7 +3,27 @@
   "WorkspaceRootPath": "C:\\Repositorios\\Breakout\\Breakout\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|c:\\repositorios\\breakout\\breakout\\assets\\scripts\\bloque_goma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|c:\\repositorios\\breakout\\breakout\\assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\score.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|C:\\Repositorios\\Breakout\\Breakout\\assets\\_scriptable_objects\\highscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|solutionrelative:assets\\_scriptable_objects\\highscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|c:\\repositorios\\breakout\\breakout\\assets\\_scriptable_objects\\persistentscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|solutionrelative:assets\\_scriptable_objects\\persistentscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|C:\\Repositorios\\Breakout\\Breakout\\assets\\scripts\\muestraevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\muestraevento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|C:\\Repositorios\\Breakout\\Breakout\\assets\\scripts\\muestrasuscriptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\muestrasuscriptor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|C:\\Repositorios\\Breakout\\Breakout\\assets\\scripts\\bloque_goma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1B91EFDE-9B25-2316-2D71-6E972A83EF85}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\bloque_goma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -34,11 +54,74 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersistentScore.cs",
+              "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\_Scriptable_Objects\\PersistentScore.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scriptable_Objects\\PersistentScore.cs",
+              "ToolTip": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\_Scriptable_Objects\\PersistentScore.cs",
+              "RelativeToolTip": "Assets\\_Scriptable_Objects\\PersistentScore.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T01:31:25.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "HighScore.cs",
+              "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\_Scriptable_Objects\\HighScore.cs",
+              "RelativeDocumentMoniker": "Assets\\_Scriptable_Objects\\HighScore.cs",
+              "ToolTip": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\_Scriptable_Objects\\HighScore.cs",
+              "RelativeToolTip": "Assets\\_Scriptable_Objects\\HighScore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T01:15:59.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Score.cs",
+              "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Score.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Score.cs",
+              "ToolTip": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Score.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Score.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T00:47:54.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MuestraSuscriptor.cs",
+              "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\MuestraSuscriptor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MuestraSuscriptor.cs",
+              "ToolTip": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\MuestraSuscriptor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MuestraSuscriptor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T23:44:20.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MuestraEvento.cs",
+              "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\MuestraEvento.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MuestraEvento.cs",
+              "ToolTip": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\MuestraEvento.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MuestraEvento.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T23:33:23.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Bloque_Mystery.cs",
               "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Bloque_Mystery.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Bloque_Mystery.cs",
@@ -50,7 +133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Bloque_Goma.cs",
               "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Bloque_Goma.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Bloque_Goma.cs",
@@ -58,12 +141,11 @@
               "RelativeToolTip": "Assets\\Scripts\\Bloque_Goma.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-20T22:53:54.912Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-20T22:53:54.912Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Bola.cs",
               "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Bola.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Bola.cs",
@@ -75,7 +157,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "Bloque_Piedra.cs",
               "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Bloque_Piedra.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Bloque_Piedra.cs",
@@ -87,7 +169,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
               "Title": "Bloque_Madera.cs",
               "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Bloque_Madera.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Bloque_Madera.cs",
@@ -99,7 +181,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "Bloque.cs",
               "DocumentMoniker": "C:\\Repositorios\\Breakout\\Breakout\\Assets\\Scripts\\Bloque.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Bloque.cs",

@@ -66,12 +66,18 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\Bloque_Piedra.cs" />
+    <Compile Include="Assets\_Scriptable_Objects\HighScore.cs" />
     <Compile Include="Assets\Scripts\Bola.cs" />
+    <Compile Include="Assets\Scripts\Score.cs" />
     <Compile Include="Assets\Scripts\Bloque_Goma.cs" />
+    <Compile Include="Assets\Scripts\MuestraEvento.cs" />
     <Compile Include="Assets\Scripts\PlayerController.cs" />
     <Compile Include="Assets\Scripts\Bloque.cs" />
+    <Compile Include="Assets\_Scriptable_Objects\PersistanceAdmin.cs" />
+    <Compile Include="Assets\Scripts\MuestraSuscriptor.cs" />
     <Compile Include="Assets\TutorialInfo\Readme.cs" />
     <Compile Include="Assets\Scripts\Bloque_Mystery.cs" />
+    <Compile Include="Assets\_Scriptable_Objects\PersistentScore.cs" />
     <Compile Include="Assets\Scripts\Bloque_Madera.cs" />
   </ItemGroup>
   <ItemGroup>

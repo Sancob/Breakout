@@ -499,8 +499,14 @@
 "Assets/Scripts/Bloque_Mystery.cs"
 "Assets/Scripts/Bloque_Piedra.cs"
 "Assets/Scripts/Bola.cs"
+"Assets/Scripts/MuestraEvento.cs"
+"Assets/Scripts/MuestraSuscriptor.cs"
 "Assets/Scripts/PlayerController.cs"
+"Assets/Scripts/Score.cs"
 "Assets/TutorialInfo/Readme.cs"
+"Assets/_Scriptable_Objects/HighScore.cs"
+"Assets/_Scriptable_Objects/PersistanceAdmin.cs"
+"Assets/_Scriptable_Objects/PersistentScore.cs"
 -langversion:9.0
 /deterministic
 /optimize-
